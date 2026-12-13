@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T09:49:51Z",
-  "total": 20,
+  "updated_at": "2026-12-13T07:39:23Z",
+  "total": 60,
   "platforms": [
     "Amazon Fashion"
   ],
@@ -15,6 +15,686 @@
     "女士泳装与沙滩服"
   ],
   "items": [
+    {
+      "id": "amz-tops-1",
+      "rank": 1,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Trendy Queen Womens Long Sleeve T Shirts Fall Fashion Basic Y2K Tops 2026 | Buttery-Soft, Super Stretchy, Fitted Cute Tops, Going Out Basic Tees, Compression Underscrubs Shirts",
+      "image_url": "https://m.media-amazon.com/images/I/71hWicdj77L.jpg",
+      "heat_score": 98,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Long Sleeve T Shirts Fall Fashion Basic Y2K Tops, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-2",
+      "rank": 2,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "ANRABESS Women Long Sleeve Shirts Ribbed Fitted Tops | Slim Basic Tee,2026 Fall Outfits,Lightweight Knit T-Shirt,Soft Underscrub,Winter Layer Clothing,Casual Work & Everyday Wear",
+      "image_url": "https://m.media-amazon.com/images/I/71QZExoIbxL.jpg",
+      "heat_score": 96,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing ANRABESS Women Long Sleeve Shirts Ribbed Fitted Tops Slim Basic Tee 2026, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-3",
+      "rank": 3,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "PRETTYGARDEN Womens Bell Long Sleeve Ribbed Knit Tops | Trendy Boat Neck Y2K Cropped Going Out Tops, Ruched Slim Fit Cute Garment Friendly Shirts, Fall Outfits, Fashion Clothing",
+      "image_url": "https://m.media-amazon.com/images/I/61Jg4BR4nVL.jpg",
+      "heat_score": 94,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Womens Bell Long Sleeve Ribbed Knit Tops Trendy Boat Neck Y2K, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-4",
+      "rank": 4,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "AUTOMET Women's Crew Neck Long Sleeve Shirts Cute Basic Tops 2026 | Compression Underscrub, High Stretch, Buttery-soft, Pairs with Jeans or Skirts, Versatile Layering, Gym to Street",
+      "image_url": "https://m.media-amazon.com/images/I/61c9MPPWsTL.jpg",
+      "heat_score": 92,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Women's Crew Neck Long Sleeve Shirts Cute Basic Tops 2026 Compression, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-5",
+      "rank": 5,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Trendy Queen Womens Square Neck Long Sleeve Shirts Cute Fall Fitted Tops | Buttery Soft,High Stretch,Body Hugging Fit,Essential Staple,Chic Layering Base,Office to Party Look",
+      "image_url": "https://m.media-amazon.com/images/I/61gYziByaeL.jpg",
+      "heat_score": 90,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Square Neck Long Sleeve Shirts Cute Fall Fitted Tops, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-6",
+      "rank": 6,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Gildan Adult Ultra Cotton T-Shirt, Style G2000, Multipack",
+      "image_url": "https://m.media-amazon.com/images/I/61x-LF9fyYL.jpg",
+      "heat_score": 88,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Gildan Adult Ultra Cotton T-Shirt Style G2000 Multipack, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-7",
+      "rank": 7,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Amazon Essentials Women's Regular-Fit Long-Sleeve Crewneck T-Shirt",
+      "image_url": "https://m.media-amazon.com/images/I/71HmhoOwRUL.jpg",
+      "heat_score": 86,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Women's Regular-Fit Long-Sleeve Crewneck T-Shirt, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-8",
+      "rank": 8,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Trendy Queen Womens Short Sleeve T Shirt Basic Summer Top | Buttery-Soft Stretch Fabric, Breathable, Figure-Flattering, Slim Fit Y2K Crop Tops for Workouts and Going Out",
+      "image_url": "https://m.media-amazon.com/images/I/613+lFVMnEL.jpg",
+      "heat_score": 84,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Short Sleeve T Shirt Basic Summer Top Buttery-Soft Stretch, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-9",
+      "rank": 9,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Trendy Queen Womens Off The Shoulder Oversized Tops | Long Sleeve Tshirts,Going Out Y2K Tops,Fall Winter Outfits,Plus Size Workout Gym Clothes,Sexy T-shirts",
+      "image_url": "https://m.media-amazon.com/images/I/71NEmca9V2L.jpg",
+      "heat_score": 82,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Off The Shoulder Oversized Tops Long Sleeve Tshirts Going, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-10",
+      "rank": 10,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "TNNZEET Long Sleeve Shirts for Women Fall Fashion Workout Crop Top Y2K 2026 | Slim Fitted Basic Tee,Soft Stretchy Underscrub,Workout & Business & Going Out,Daily Wear School Teacher Outfit,Winter Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/71ISiBYu4DL.jpg",
+      "heat_score": 80,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing TNNZEET Long Sleeve Shirts for Women Fall Fashion Workout Crop Top Y2K, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-11",
+      "rank": 11,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Amazon Essentials Women's Slim-Fit Ribbed Scoop Neck Tank Tops, Pack of 2",
+      "image_url": "https://m.media-amazon.com/images/I/51TmtEZwP9L.jpg",
+      "heat_score": 78,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Women's Slim-Fit Ribbed Scoop Neck Tank Tops Pack of 2, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-12",
+      "rank": 12,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Zeagoo Satin Blouses for Women Silk Button Down Shirts Long Sleeve Tops | Dressy Casual Shirts, Business Casual Outfits, Ladys Fashion Clothes for Spring Summer Fall",
+      "image_url": "https://m.media-amazon.com/images/I/7106ViLWLqL.jpg",
+      "heat_score": 76,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Satin Blouses for Women Silk Button Down Shirts Long Sleeve Tops, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-13",
+      "rank": 13,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Trendy Queen Women's Double Lined Square Neck Tank Top | Buttery Soft Not See Through Crop Cami, Stretchy Slim Fit Tank for Summer Layering & Daily Casual Workout Wear",
+      "image_url": "https://m.media-amazon.com/images/I/61Dpulp6GbL.jpg",
+      "heat_score": 74,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Women's Double Lined Square Neck Tank Top Buttery Soft Not, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-14",
+      "rank": 14,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "AUTOMET Women's Long Sleeve Crewneck Shirts Casual Basic Tops | Fall Winter, Travel Outfits, Airport Ready, Teacher Shirts, Basic Tops, Soft Breathable, Work Tops, Solo or Layered",
+      "image_url": "https://m.media-amazon.com/images/I/71T9DKxCEWL.jpg",
+      "heat_score": 72,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Women's Long Sleeve Crewneck Shirts Casual Basic Tops Fall Winter Travel, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-15",
+      "rank": 15,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Christmas Snowman Snowflake Leopard Striped T-Shirt Women Cute Graphic Long Sleeve Casual Tunics Tops",
+      "image_url": "https://m.media-amazon.com/images/I/51Y3C6jn6rL.jpg",
+      "heat_score": 70,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Christmas Snowman Snowflake Leopard Striped T-Shirt Women Cute Graphic Long Sleeve Casual, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-16",
+      "rank": 16,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Zeagoo Women Long Sleeve Shirts Slim Fit Going Out Tops Crewneck Basic Tee | Stretchy Fitted Tops for Casual, Versatile T-Shirt, Soft Layering Shirts, Perfect for Summer and Fall Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/71qDSW+VUcL.jpg",
+      "heat_score": 68,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Women Long Sleeve Shirts Slim Fit Going Out Tops Crewneck Basic, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-17",
+      "rank": 17,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Zeagoo Women Long Sleeve Shirts Ribbed Tops Crewneck Basic Tee | Stretchy Ribbed Tops Ideal for Business Casual,Daily Wear, Going Out & Work, Perfect for Summer and Fall Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/81d2HmQWNML.jpg",
+      "heat_score": 66,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Women Long Sleeve Shirts Ribbed Tops Crewneck Basic Tee Stretchy Ribbed, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-18",
+      "rank": 18,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "Saloogoe Long Sleeve Shirts for Women 2026 Fall Clothes Tunic Tops Loose Fit Dressy Crewneck Pullover Sweaters Curved Hem",
+      "image_url": "https://m.media-amazon.com/images/I/81Nk9XTGkOL.jpg",
+      "heat_score": 64,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Saloogoe Long Sleeve Shirts for Women 2026 Fall Clothes Tunic Tops Loose, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-19",
+      "rank": 19,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "IWD Women's Long Sleeve Mock Neck Shirt Ribbed Knit Ruched Slim Fit Tops | Soft Stretchy, Fitted Cinched Waist, Business Casual Going Out Outfit, Work Office Daily Dressy Tee, 2026 Fall Winter Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/818sw-hg4xL.jpg",
+      "heat_score": 62,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing IWD Women's Long Sleeve Mock Neck Shirt Ribbed Knit Ruched Slim Fit, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-tops-20",
+      "rank": 20,
+      "platform": "Amazon Fashion",
+      "category_key": "tops",
+      "category_name": "上衣与衬衫",
+      "category_en": "Tops & Shirts",
+      "title": "PRETTYGARDEN Womens Lace Long Sleeve Tops Sheer Mesh Blouse | Mock Neck Floral See Through, Slim Fitted, Soft Stretchy Elegant, Going Out Concert, Club Party Outfits, Fall Fashion Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/81KYLCGv0lL.jpg",
+      "heat_score": 60,
+      "tags": [
+        "Amazon Bestseller",
+        "Tops & Shirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Womens Lace Long Sleeve Tops Sheer Mesh Blouse Mock Neck Floral, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-1",
+      "rank": 1,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "IDEALSANXUN Womens High Waist Plaid Skirt Bodycon Pencil Wool Mini Skirts | Side Zipper Fly, Above the Knee Length, High Waisted with Soft Fully Lined, Fall Fashion Outfits Winter Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/71hPN9RqMoL.jpg",
+      "heat_score": 98,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing IDEALSANXUN Womens High Waist Plaid Skirt Bodycon Pencil Wool Mini Skirts Side, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-2",
+      "rank": 2,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "BTFBM Elegant Satin Long Skirts for Women Dressy 2026 Fall Fashion Clothing | High Waist, Lightweight, Flowy A-Line, Midi Skirt, Baby Shower, Graduation, Wedding Guest, Vacation, Business Casual Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/61IxX-otv3L.jpg",
+      "heat_score": 96,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing BTFBM Elegant Satin Long Skirts for Women Dressy 2026 Fall Fashion Clothing, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-3",
+      "rank": 3,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Hybrid & Company Women's Premium Nylon Ponte Stretch High Waist Pencil Suit Skirt Below Knee",
+      "image_url": "https://m.media-amazon.com/images/I/41B3U6FsucL.jpg",
+      "heat_score": 94,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Hybrid & Company Women's Premium Nylon Ponte Stretch High Waist Pencil Suit, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-4",
+      "rank": 4,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "IDEALSANXUN Womens Plaid Wool Skirts Elastic Waist A-Line Pleated Tartan Long Skirts",
+      "image_url": "https://m.media-amazon.com/images/I/4180zMuq2GL.jpg",
+      "heat_score": 92,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing IDEALSANXUN Womens Plaid Wool Skirts Elastic Waist A-Line Pleated Tartan Long Skirts, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-5",
+      "rank": 5,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Zeagoo Skirts for Women High Waist Skirt Elegant Midi Skirt Satin",
+      "image_url": "https://m.media-amazon.com/images/I/51RdW5YaV-L.jpg",
+      "heat_score": 90,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Skirts for Women High Waist Skirt Elegant Midi Skirt Satin, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-6",
+      "rank": 6,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Kinghua Womens Wool Plaid Mini Skirt Fall Winter High Waisted Bodycon Pencil Skirt",
+      "image_url": "https://m.media-amazon.com/images/I/716wqyWERGL.jpg",
+      "heat_score": 88,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Kinghua Womens Wool Plaid Mini Skirt Fall Winter High Waisted Bodycon Pencil, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-7",
+      "rank": 7,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "IDEALSANXUN Plaid Skirts for Women Fall Winter Knee Length Pencil Wool Skirt with Slit",
+      "image_url": "https://m.media-amazon.com/images/I/71nd+GmTS3L.jpg",
+      "heat_score": 86,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing IDEALSANXUN Plaid Skirts for Women Fall Winter Knee Length Pencil Wool Skirt, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-8",
+      "rank": 8,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Leafsay Womens Maxi Skirt Long Flowy Summer A-Line High Waist Skirts | Elastic Waistband with Pockets, Lightweight Fabric, Casual Wear, Swing beach boho Outfits, Fashion Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/51eDgSl1qkL.jpg",
+      "heat_score": 84,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Leafsay Womens Maxi Skirt Long Flowy Summer A-Line High Waist Skirts Elastic, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-9",
+      "rank": 9,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Outoshe Women's Satin Midi Skirt High Waisted A Line White Silk Long Skirts | Flowy, Pull On, Bias Cut, Hidden Elasticized Waistband, Silky, Casual Outfits for Women",
+      "image_url": "https://m.media-amazon.com/images/I/51brX1Fz7EL.jpg",
+      "heat_score": 82,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Outoshe Women's Satin Midi Skirt High Waisted A Line White Silk Long, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-10",
+      "rank": 10,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "PRETTYGARDEN Womens High Waist Faux Suede A Line Midi Skirt | Hidden Stretch Elastic Waist, Front Back Panel Stitching, Vintage Elegant Mid-Calf Long Skirts for Fall Winter Office Daily",
+      "image_url": "https://m.media-amazon.com/images/I/71t6OdU03WL.jpg",
+      "heat_score": 80,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Womens High Waist Faux Suede A Line Midi Skirt Hidden Stretch, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-11",
+      "rank": 11,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "VividMosaic Lace Trim Satin Midi Skirt High Waisted Long Skirt for Women | Hidden Elastic Waistband, Lace Patchwork, A-Line, Flowy Hem, Elegant Casual Outfits, 2026 Fall Winter Trendy",
+      "image_url": "https://m.media-amazon.com/images/I/716kJR87GIL.jpg",
+      "heat_score": 78,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing VividMosaic Lace Trim Satin Midi Skirt High Waisted Long Skirt for Women, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-12",
+      "rank": 12,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "PRETTYGARDEN Women's Silk Satin Maxi Skirts Fall Clothes | Soft Smooth Fabric, Elastic High Waisted, A Line Mermaid, Bodycon Long, Trendy Fashion, Date Night, Business Casual Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/61tvXzalXzL.jpg",
+      "heat_score": 76,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's Silk Satin Maxi Skirts Fall Clothes Soft Smooth Fabric Elastic, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-13",
+      "rank": 13,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "utcoco Womens Long Faux Leather Skirt Bodycon High Waist Slim Pencil Midi Skirt",
+      "image_url": "https://m.media-amazon.com/images/I/61mgfLPvaUL.jpg",
+      "heat_score": 74,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing utcoco Womens Long Faux Leather Skirt Bodycon High Waist Slim Pencil Midi, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-14",
+      "rank": 14,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Wenrine Womens Corduroy Mini Skirt High Waisted A-line Short Skirts | Business Casual, Vintage, Fall Winter Clothes, Festival Party, Holiday Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/61IPcRVyU-L.jpg",
+      "heat_score": 72,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Wenrine Womens Corduroy Mini Skirt High Waisted A-line Short Skirts Business Casual, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-15",
+      "rank": 15,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "BTFBM Lace Trim Satin Skirts for Women Elegant Fall Fashion Clothing 2026 | Lightweight, High Waist, Flared A-Line, Flowy Maxi Skirt, Wedding Guest, Cocktail Party Graduation, Holiday Going Out Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/71lgLOxjnmL.jpg",
+      "heat_score": 70,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing BTFBM Lace Trim Satin Skirts for Women Elegant Fall Fashion Clothing 2026, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-16",
+      "rank": 16,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Skrtimory Womens Satin Silk Maxi Skirts Drawstring Casual A-Line Long Skirt | Adjustable Drawstring ,Bias Cut, Flared, A-Line, Elegant Outfits, Silky Slip Skirt Long Skirt for Women",
+      "image_url": "https://m.media-amazon.com/images/I/611ZS3D9GAL.jpg",
+      "heat_score": 68,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Skrtimory Womens Satin Silk Maxi Skirts Drawstring Casual A-Line Long Skirt Adjustable, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-17",
+      "rank": 17,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Zeagoo Plaid Skirts for Women Elastic Waist ALine Tartan Skirt with Pockets | Wool Plaid Skirts for Womens,Flannel Midi Skirt,High Waist,Thick,Fall Winter Skirts for Womens 2026,Pleated Long Skirt Trendy",
+      "image_url": "https://m.media-amazon.com/images/I/814EdmO1a9L.jpg",
+      "heat_score": 66,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Plaid Skirts for Women Elastic Waist ALine Tartan Skirt with Pockets, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-18",
+      "rank": 18,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "OFEEFAN Stain Skirts for Women Elegant High Waist Cocktail Party Midi Skirt | Silky satin midi skirt, hidden elastic high waist, sizes XS–XL for daily & party wear",
+      "image_url": "https://m.media-amazon.com/images/I/61vuOPzqy1L.jpg",
+      "heat_score": 64,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing OFEEFAN Stain Skirts for Women Elegant High Waist Cocktail Party Midi Skirt, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-19",
+      "rank": 19,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "PRETTYGARDEN Women's Plaid High Waisted A-Line Midi Skirts | Elastic Waistband, Long Flowy Skirt, Classic Tartan Print, Vintage Style, Casual & Formal Wear, Fall Outfits Winter Clothing",
+      "image_url": "https://m.media-amazon.com/images/I/81oGQ4vX1tL.jpg",
+      "heat_score": 62,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's Plaid High Waisted A-Line Midi Skirts Elastic Waistband Long Flowy, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-skirts-20",
+      "rank": 20,
+      "platform": "Amazon Fashion",
+      "category_key": "skirts",
+      "category_name": "半身裙",
+      "category_en": "Skirts",
+      "title": "Urban Coco Women's Mini Skater Skirt | Stretchy pull-on, high waisted, above-knee flowy A-line, for casual, school, work, party, Halloween, and cosplay costumes",
+      "image_url": "https://m.media-amazon.com/images/I/61WWnj6z8eL.jpg",
+      "heat_score": 60,
+      "tags": [
+        "Amazon Bestseller",
+        "Skirts",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Urban Coco Women's Mini Skater Skirt Stretchy pull-on high waisted above-knee flowy, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
     {
       "id": "amz-sweaters-1",
       "rank": 1,
@@ -39,26 +719,9 @@
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "Amazon Essentials Men's Long-Sleeve 100% Cotton Knitted Fisherman Cable Crewneck Sweater",
-      "image_url": "https://m.media-amazon.com/images/I/91nhHAQ8PiL.jpg",
-      "heat_score": 96,
-      "tags": [
-        "Amazon Bestseller",
-        "Sweaters & Knits",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Men's Long-Sleeve 100% Cotton Knitted Fisherman Cable Crewneck Sweater, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-sweaters-3",
-      "rank": 3,
-      "platform": "Amazon Fashion",
-      "category_key": "sweaters",
-      "category_name": "毛衣与针织衫",
-      "category_en": "Sweaters & Knits",
       "title": "Wrangler Authentics Men's Long Sleeve Fleece Quarter-zip",
       "image_url": "https://m.media-amazon.com/images/I/71wzVm7dIYL.jpg",
-      "heat_score": 94,
+      "heat_score": 96,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
@@ -67,21 +730,38 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Wrangler Authentics Men's Long Sleeve Fleece Quarter-zip, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
+      "id": "amz-sweaters-3",
+      "rank": 3,
+      "platform": "Amazon Fashion",
+      "category_key": "sweaters",
+      "category_name": "毛衣与针织衫",
+      "category_en": "Sweaters & Knits",
+      "title": "Amazon Essentials Men's Long-Sleeve 100% Cotton Knitted Fisherman Cable Crewneck Sweater",
+      "image_url": "https://m.media-amazon.com/images/I/91nhHAQ8PiL.jpg",
+      "heat_score": 94,
+      "tags": [
+        "Amazon Bestseller",
+        "Sweaters & Knits",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Men's Long-Sleeve 100% Cotton Knitted Fisherman Cable Crewneck Sweater, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
       "id": "amz-sweaters-4",
       "rank": 4,
       "platform": "Amazon Fashion",
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "Utopia Wear Cotton Blend Turtleneck Men Slim Fit UPF 50+ Pullover Sweater | Mens Turtleneck, Long Sleeves, Soft Feel, Breathable, Lightweight & Comfortable",
-      "image_url": "https://m.media-amazon.com/images/I/61YE3sqNHeL.jpg",
+      "title": "Mylldey 1/4 Zip Pullover Mens Sweaters Lightweight Men's Knit Sweaters | Soft Long Sleeve Mens Sweater Pullover",
+      "image_url": "https://m.media-amazon.com/images/I/812zIvUkxhL.jpg",
       "heat_score": 92,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Utopia Wear Cotton Blend Turtleneck Men Slim Fit UPF 50+ Pullover Sweater, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Mylldey 1/4 Zip Pullover Mens Sweaters Lightweight Men's Knit Sweaters Soft Long, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-sweaters-5",
@@ -107,15 +787,15 @@
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "Mylldey 1/4 Zip Pullover Mens Sweaters Lightweight Men's Knit Sweaters | Soft Long Sleeve Mens Sweater Pullover",
-      "image_url": "https://m.media-amazon.com/images/I/812zIvUkxhL.jpg",
+      "title": "Utopia Wear Cotton Blend Turtleneck Men Slim Fit UPF 50+ Pullover Sweater | Mens Turtleneck, Long Sleeves, Soft Feel, Breathable, Lightweight & Comfortable",
+      "image_url": "https://m.media-amazon.com/images/I/61YE3sqNHeL.jpg",
       "heat_score": 88,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Mylldey 1/4 Zip Pullover Mens Sweaters Lightweight Men's Knit Sweaters Soft Long, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Utopia Wear Cotton Blend Turtleneck Men Slim Fit UPF 50+ Pullover Sweater, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-sweaters-7",
@@ -141,26 +821,9 @@
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "COOFANDY Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Pullover | Casual Polo Sweaters, Quarter Zip Pullover, Business Winter Fall, Relaxed Fit, Knit Turtleneck Sweater, Metal Zipper Pull",
-      "image_url": "https://m.media-amazon.com/images/I/71vm5me60oL.jpg",
-      "heat_score": 84,
-      "tags": [
-        "Amazon Bestseller",
-        "Sweaters & Knits",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing COOFANDY Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Pullover Casual, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-sweaters-9",
-      "rank": 9,
-      "platform": "Amazon Fashion",
-      "category_key": "sweaters",
-      "category_name": "毛衣与针织衫",
-      "category_en": "Sweaters & Knits",
       "title": "Lands' End Bedford Rib Quarter Zip Pullover Sweater | 60% Cotton and 40% Polyester, True to Size, Big and Tall, pullover sweater, Wardrobe Essential, Dress Up or Down",
       "image_url": "https://m.media-amazon.com/images/I/61hrsgnIMbL.jpg",
-      "heat_score": 82,
+      "heat_score": 84,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
@@ -169,15 +832,15 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Lands' End Bedford Rib Quarter Zip Pullover Sweater 60% Cotton and 40%, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-sweaters-10",
-      "rank": 10,
+      "id": "amz-sweaters-9",
+      "rank": 9,
       "platform": "Amazon Fashion",
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
       "title": "Ugly Christmas Sweater for Men Funny Santa Beer Snowflake Pullover",
       "image_url": "https://m.media-amazon.com/images/I/81yFBkAYPcL.jpg",
-      "heat_score": 80,
+      "heat_score": 82,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
@@ -186,15 +849,15 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Ugly Christmas Sweater for Men Funny Santa Beer Snowflake Pullover, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-sweaters-11",
-      "rank": 11,
+      "id": "amz-sweaters-10",
+      "rank": 10,
       "platform": "Amazon Fashion",
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
       "title": "Amazon Essentials Men's Quarter-Zip French Rib Mock Neck Sweater, Casual Wear",
       "image_url": "https://m.media-amazon.com/images/I/913DNNq-jrL.jpg",
-      "heat_score": 78,
+      "heat_score": 80,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
@@ -203,32 +866,32 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Men's Quarter-Zip French Rib Mock Neck Sweater Casual Wear, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
+      "id": "amz-sweaters-11",
+      "rank": 11,
+      "platform": "Amazon Fashion",
+      "category_key": "sweaters",
+      "category_name": "毛衣与针织衫",
+      "category_en": "Sweaters & Knits",
+      "title": "COOFANDY Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Pullover | Casual Polo Sweaters, Quarter Zip Pullover, Business Winter Fall, Relaxed Fit, Knit Turtleneck Sweater, Metal Zipper Pull",
+      "image_url": "https://m.media-amazon.com/images/I/71TIshNFRHL.jpg",
+      "heat_score": 78,
+      "tags": [
+        "Amazon Bestseller",
+        "Sweaters & Knits",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing COOFANDY Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Pullover Casual, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
       "id": "amz-sweaters-12",
       "rank": 12,
       "platform": "Amazon Fashion",
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "Nautica Men's Quarter-Zip Sweater",
-      "image_url": "https://m.media-amazon.com/images/I/81Hu9s2UexL.jpg",
-      "heat_score": 76,
-      "tags": [
-        "Amazon Bestseller",
-        "Sweaters & Knits",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Nautica Men's Quarter-Zip Sweater, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-sweaters-13",
-      "rank": 13,
-      "platform": "Amazon Fashion",
-      "category_key": "sweaters",
-      "category_name": "毛衣与针织衫",
-      "category_en": "Sweaters & Knits",
       "title": "Yeokou Men's Casual Slim Full Zip Thick Knitted Cardigan Sweaters with Pockets",
       "image_url": "https://m.media-amazon.com/images/I/81cA3ubtXwL.jpg",
-      "heat_score": 74,
+      "heat_score": 76,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
@@ -237,21 +900,38 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Yeokou Men's Casual Slim Full Zip Thick Knitted Cardigan Sweaters with Pockets, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
+      "id": "amz-sweaters-13",
+      "rank": 13,
+      "platform": "Amazon Fashion",
+      "category_key": "sweaters",
+      "category_name": "毛衣与针织衫",
+      "category_en": "Sweaters & Knits",
+      "title": "Amazon Essentials Men's 100% Cotton Quarter-Zip Mock Neck Sweater",
+      "image_url": "https://m.media-amazon.com/images/I/81Ot+Mun1zL.jpg",
+      "heat_score": 74,
+      "tags": [
+        "Amazon Bestseller",
+        "Sweaters & Knits",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Men's 100% Cotton Quarter-Zip Mock Neck Sweater, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
       "id": "amz-sweaters-14",
       "rank": 14,
       "platform": "Amazon Fashion",
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "Sailwind Men's Crewneck Sweater Soft Casual Sweaters for Men Classic Pullover Sweaters with Ribbing Edge",
-      "image_url": "https://m.media-amazon.com/images/I/61HGXB+AUhL.jpg",
+      "title": "Nautica Men's Quarter-Zip Sweater",
+      "image_url": "https://m.media-amazon.com/images/I/81Hu9s2UexL.jpg",
       "heat_score": 72,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Sailwind Men's Crewneck Sweater Soft Casual Sweaters for Men Classic Pullover Sweaters, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Nautica Men's Quarter-Zip Sweater, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-sweaters-15",
@@ -260,15 +940,15 @@
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "COOFANDY Mens Ribbed Slim Fit Knitted Pullover Casual Turtleneck Sweater | Premium anti-shrink knit turtleneck. Soft, warm & stretchy—perfect for casual, work or outdoor wear in fall/winter.",
-      "image_url": "https://m.media-amazon.com/images/I/81NxfPkxFzL.jpg",
+      "title": "Sailwind Men's Crewneck Sweater Soft Casual Sweaters for Men Classic Pullover Sweaters with Ribbing Edge",
+      "image_url": "https://m.media-amazon.com/images/I/61HGXB+AUhL.jpg",
       "heat_score": 70,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing COOFANDY Mens Ribbed Slim Fit Knitted Pullover Casual Turtleneck Sweater Premium anti-shrink, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Sailwind Men's Crewneck Sweater Soft Casual Sweaters for Men Classic Pullover Sweaters, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-sweaters-16",
@@ -277,15 +957,15 @@
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "Amazon Essentials Men's 100% Cotton Quarter-Zip Mock Neck Sweater",
-      "image_url": "https://m.media-amazon.com/images/I/81Ot+Mun1zL.jpg",
+      "title": "PJ PAUL JONES Mens Quarter Zip Sweater Dress Textured Pullover | Half Zip, Long Sleeve, Mock Neck, Slim Fit, Lightweight, Fall Winter Clothing, Suit for Casual Business Formal Office Church",
+      "image_url": "https://m.media-amazon.com/images/I/81pmsd3S2rL.jpg",
       "heat_score": 68,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Men's 100% Cotton Quarter-Zip Mock Neck Sweater, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PJ PAUL JONES Mens Quarter Zip Sweater Dress Textured Pullover Half Zip, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-sweaters-17",
@@ -311,15 +991,15 @@
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "PJ PAUL JONES Mens Quarter Zip Sweater Dress Textured Pullover | Half Zip, Long Sleeve, Mock Neck, Slim Fit, Lightweight, Fall Winter Clothing, Suit for Casual Business Formal Office Church",
-      "image_url": "https://m.media-amazon.com/images/I/81pmsd3S2rL.jpg",
+      "title": "COOFANDY Mens Ribbed Slim Fit Knitted Pullover Casual Turtleneck Sweater | Premium anti-shrink knit turtleneck. Soft, warm & stretchy—perfect for casual, work or outdoor wear in fall/winter.",
+      "image_url": "https://m.media-amazon.com/images/I/81NxfPkxFzL.jpg",
       "heat_score": 64,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PJ PAUL JONES Mens Quarter Zip Sweater Dress Textured Pullover Half Zip, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing COOFANDY Mens Ribbed Slim Fit Knitted Pullover Casual Turtleneck Sweater Premium anti-shrink, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-sweaters-19",
@@ -345,15 +1025,15 @@
       "category_key": "sweaters",
       "category_name": "毛衣与针织衫",
       "category_en": "Sweaters & Knits",
-      "title": "COOFANDY Mens Casual V Neck Sweater Knit Slim Fit Long Sleeve Pullover Top | Fall Winter Fashion, Llightweight, Soft, Solid, Casual Business, Classic and Vintage, Ribbed Hem, Ribbed Cuff",
-      "image_url": "https://m.media-amazon.com/images/I/71-RIwG+WsL.jpg",
+      "title": "PJ PAUL JONES Mens Sweater Quarter Zip Mock Neck Pullover | 1/4 Zipper, Knit Textured Design, Long Sleeve, Slim Fit, Suit for Casual Business Work, Warm & Soft, Fall Winter Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/81QFa8x6c+L.jpg",
       "heat_score": 60,
       "tags": [
         "Amazon Bestseller",
         "Sweaters & Knits",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing COOFANDY Mens Casual V Neck Sweater Knit Slim Fit Long Sleeve Pullover, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PJ PAUL JONES Mens Sweater Quarter Zip Mock Neck Pullover 1/4 Zipper, high-end Sweaters & Knits editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     }
   ]
 }
