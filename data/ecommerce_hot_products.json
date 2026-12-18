@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T22:20:32Z",
-  "total": 80,
+  "updated_at": "2026-12-18T22:31:55Z",
+  "total": 40,
   "platforms": [
     "Amazon Fashion"
   ],
@@ -15,346 +15,6 @@
     "女士泳装与沙滩服"
   ],
   "items": [
-    {
-      "id": "amz-skirts-1",
-      "rank": 1,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "IDEALSANXUN Womens High Waist Plaid Skirt Bodycon Pencil Wool Mini Skirts | Side Zipper Fly, Above the Knee Length, High Waisted with Soft Fully Lined, Fall Fashion Outfits Winter Clothes",
-      "image_url": "https://m.media-amazon.com/images/I/71hPN9RqMoL.jpg",
-      "heat_score": 98,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing IDEALSANXUN Womens High Waist Plaid Skirt Bodycon Pencil Wool Mini Skirts Side, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-2",
-      "rank": 2,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "BTFBM Elegant Satin Long Skirts for Women Dressy 2026 Fall Fashion Clothing | High Waist, Lightweight, Flowy A-Line, Midi Skirt, Baby Shower, Graduation, Wedding Guest, Vacation, Business Casual Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/61IxX-otv3L.jpg",
-      "heat_score": 96,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing BTFBM Elegant Satin Long Skirts for Women Dressy 2026 Fall Fashion Clothing, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-3",
-      "rank": 3,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "Hybrid & Company Women's Premium Nylon Ponte Stretch High Waist Pencil Suit Skirt Below Knee",
-      "image_url": "https://m.media-amazon.com/images/I/41B3U6FsucL.jpg",
-      "heat_score": 94,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Hybrid & Company Women's Premium Nylon Ponte Stretch High Waist Pencil Suit, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-4",
-      "rank": 4,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "IDEALSANXUN Womens Plaid Wool Skirts Elastic Waist A-Line Pleated Tartan Long Skirts",
-      "image_url": "https://m.media-amazon.com/images/I/4180zMuq2GL.jpg",
-      "heat_score": 92,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing IDEALSANXUN Womens Plaid Wool Skirts Elastic Waist A-Line Pleated Tartan Long Skirts, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-5",
-      "rank": 5,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "Zeagoo Skirts for Women High Waist Skirt Elegant Midi Skirt Satin",
-      "image_url": "https://m.media-amazon.com/images/I/51RdW5YaV-L.jpg",
-      "heat_score": 90,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Skirts for Women High Waist Skirt Elegant Midi Skirt Satin, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-6",
-      "rank": 6,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "Kinghua Womens Wool Plaid Mini Skirt Fall Winter High Waisted Bodycon Pencil Skirt",
-      "image_url": "https://m.media-amazon.com/images/I/716wqyWERGL.jpg",
-      "heat_score": 88,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Kinghua Womens Wool Plaid Mini Skirt Fall Winter High Waisted Bodycon Pencil, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-7",
-      "rank": 7,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "IDEALSANXUN Plaid Skirts for Women Fall Winter Knee Length Pencil Wool Skirt with Slit",
-      "image_url": "https://m.media-amazon.com/images/I/71nd+GmTS3L.jpg",
-      "heat_score": 86,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing IDEALSANXUN Plaid Skirts for Women Fall Winter Knee Length Pencil Wool Skirt, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-8",
-      "rank": 8,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "Leafsay Womens Maxi Skirt Long Flowy Summer A-Line High Waist Skirts | Elastic Waistband with Pockets, Lightweight Fabric, Casual Wear, Swing beach boho Outfits, Fashion Clothes",
-      "image_url": "https://m.media-amazon.com/images/I/51eDgSl1qkL.jpg",
-      "heat_score": 84,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Leafsay Womens Maxi Skirt Long Flowy Summer A-Line High Waist Skirts Elastic, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-9",
-      "rank": 9,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "PRETTYGARDEN Womens High Waist Faux Suede A Line Midi Skirt | Hidden Stretch Elastic Waist, Front Back Panel Stitching, Vintage Elegant Mid-Calf Long Skirts for Fall Winter Office Daily",
-      "image_url": "https://m.media-amazon.com/images/I/71t6OdU03WL.jpg",
-      "heat_score": 82,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Womens High Waist Faux Suede A Line Midi Skirt Hidden Stretch, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-10",
-      "rank": 10,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "Outoshe Women's Satin Midi Skirt High Waisted A Line White Silk Long Skirts | Flowy, Pull On, Bias Cut, Hidden Elasticized Waistband, Silky, Casual Outfits for Women",
-      "image_url": "https://m.media-amazon.com/images/I/51brX1Fz7EL.jpg",
-      "heat_score": 80,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Outoshe Women's Satin Midi Skirt High Waisted A Line White Silk Long, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-11",
-      "rank": 11,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "VividMosaic Lace Trim Satin Midi Skirt High Waisted Long Skirt for Women | Hidden Elastic Waistband, Lace Patchwork, A-Line, Flowy Hem, Elegant Casual Outfits, 2026 Fall Winter Trendy",
-      "image_url": "https://m.media-amazon.com/images/I/716kJR87GIL.jpg",
-      "heat_score": 78,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing VividMosaic Lace Trim Satin Midi Skirt High Waisted Long Skirt for Women, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-12",
-      "rank": 12,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "BTFBM Lace Trim Satin Skirts for Women Elegant Fall Fashion Clothing 2026 | Lightweight, High Waist, Flared A-Line, Flowy Maxi Skirt, Wedding Guest, Cocktail Party Graduation, Holiday Going Out Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/71lgLOxjnmL.jpg",
-      "heat_score": 76,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing BTFBM Lace Trim Satin Skirts for Women Elegant Fall Fashion Clothing 2026, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-13",
-      "rank": 13,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "utcoco Womens Long Faux Leather Skirt Bodycon High Waist Slim Pencil Midi Skirt",
-      "image_url": "https://m.media-amazon.com/images/I/41ZMVlzIrfL.jpg",
-      "heat_score": 74,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing utcoco Womens Long Faux Leather Skirt Bodycon High Waist Slim Pencil Midi, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-14",
-      "rank": 14,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "Skrtimory Womens Satin Silk Maxi Skirts Drawstring Casual A-Line Long Skirt | Adjustable Drawstring ,Bias Cut, Flared, A-Line, Elegant Outfits, Silky Slip Skirt Long Skirt for Women",
-      "image_url": "https://m.media-amazon.com/images/I/61CnuUDAZ5L.jpg",
-      "heat_score": 72,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Skrtimory Womens Satin Silk Maxi Skirts Drawstring Casual A-Line Long Skirt Adjustable, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-15",
-      "rank": 15,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "PRETTYGARDEN Women's Plaid High Waisted A-Line Midi Skirts | Elastic Waistband, Long Flowy Skirt, Classic Tartan Print, Vintage Style, Casual & Formal Wear, Fall Outfits Winter Clothing",
-      "image_url": "https://m.media-amazon.com/images/I/81oGQ4vX1tL.jpg",
-      "heat_score": 70,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's Plaid High Waisted A-Line Midi Skirts Elastic Waistband Long Flowy, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-16",
-      "rank": 16,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "Wenrine Womens Corduroy Mini Skirt High Waisted A-line Short Skirts | Business Casual, Vintage, Fall Winter Clothes, Festival Party, Holiday Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/61IPcRVyU-L.jpg",
-      "heat_score": 68,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Wenrine Womens Corduroy Mini Skirt High Waisted A-line Short Skirts Business Casual, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-17",
-      "rank": 17,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "PRETTYGARDEN Women's Silk Satin Maxi Skirts Fall Clothes | Soft Smooth Fabric, Elastic High Waisted, A Line Mermaid, Bodycon Long, Trendy Fashion, Date Night, Business Casual Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/61tvXzalXzL.jpg",
-      "heat_score": 66,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's Silk Satin Maxi Skirts Fall Clothes Soft Smooth Fabric Elastic, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-18",
-      "rank": 18,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "OFEEFAN Stain Skirts for Women Elegant High Waist Cocktail Party Midi Skirt | Silky satin midi skirt, hidden elastic high waist, sizes XS–XL for daily & party wear",
-      "image_url": "https://m.media-amazon.com/images/I/61vuOPzqy1L.jpg",
-      "heat_score": 64,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing OFEEFAN Stain Skirts for Women Elegant High Waist Cocktail Party Midi Skirt, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-19",
-      "rank": 19,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "Urban Coco Women's Mini Skater Skirt | Stretchy pull-on, high waisted, above-knee flowy A-line, for casual, school, work, party, Halloween, and cosplay costumes",
-      "image_url": "https://m.media-amazon.com/images/I/61WWnj6z8eL.jpg",
-      "heat_score": 62,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Urban Coco Women's Mini Skater Skirt Stretchy pull-on high waisted above-knee flowy, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-skirts-20",
-      "rank": 20,
-      "platform": "Amazon Fashion",
-      "category_key": "skirts",
-      "category_name": "半身裙",
-      "category_en": "Skirts",
-      "title": "PRETTYGARDEN Women's Satin Midi Skirts Dressy Casual | A Line Flowy Skirt, High Waisted, Silky Smooth, Casual & Formal Wear, Elegant Cocktail, Wedding Guest, Fall Party Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/61Qfu1wkl-L.jpg",
-      "heat_score": 60,
-      "tags": [
-        "Amazon Bestseller",
-        "Skirts",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's Satin Midi Skirts Dressy Casual A Line Flowy Skirt High, high-end Skirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
     {
       "id": "amz-pants-1",
       "rank": 1,
@@ -413,26 +73,9 @@
       "category_key": "pants",
       "category_name": "裤装与牛仔",
       "category_en": "Pants & Jeans",
-      "title": "DLOODA Womens Bootcut Dress Pants Business Casual Work Pants with Pockets | Comfortable Stretch Fabric, High Waist, Pull On, Faux Fly, Flattering Fit, Office Slacks, Versatility, Casual, Travel",
-      "image_url": "https://m.media-amazon.com/images/I/61hJ-EwS+JL.jpg",
-      "heat_score": 92,
-      "tags": [
-        "Amazon Bestseller",
-        "Pants & Jeans",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing DLOODA Womens Bootcut Dress Pants Business Casual Work Pants with Pockets Comfortable, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-pants-5",
-      "rank": 5,
-      "platform": "Amazon Fashion",
-      "category_key": "pants",
-      "category_name": "裤装与牛仔",
-      "category_en": "Pants & Jeans",
       "title": "Ewedoos Wide Leg Dress Work Pants for Women Business Casual Office Outfits | Stretchy Pull on Slacks Trousers, Wrinkle-Resistant, 2 Side Pockets, Comfy for All-Day Wear, Business Casual, Travel,Teacher",
       "image_url": "https://m.media-amazon.com/images/I/718itE4zCBL.jpg",
-      "heat_score": 90,
+      "heat_score": 92,
       "tags": [
         "Amazon Bestseller",
         "Pants & Jeans",
@@ -441,21 +84,38 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Ewedoos Wide Leg Dress Work Pants for Women Business Casual Office Outfits, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
+      "id": "amz-pants-5",
+      "rank": 5,
+      "platform": "Amazon Fashion",
+      "category_key": "pants",
+      "category_name": "裤装与牛仔",
+      "category_en": "Pants & Jeans",
+      "title": "DLOODA Womens Bootcut Dress Pants Business Casual Work Pants with Pockets | Comfortable Stretch Fabric, High Waist, Pull On, Faux Fly, Flattering Fit, Office Slacks, Versatility, Casual, Travel",
+      "image_url": "https://m.media-amazon.com/images/I/61hJ-EwS+JL.jpg",
+      "heat_score": 90,
+      "tags": [
+        "Amazon Bestseller",
+        "Pants & Jeans",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing DLOODA Womens Bootcut Dress Pants Business Casual Work Pants with Pockets Comfortable, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
       "id": "amz-pants-6",
       "rank": 6,
       "platform": "Amazon Fashion",
       "category_key": "pants",
       "category_name": "裤装与牛仔",
       "category_en": "Pants & Jeans",
-      "title": "PRETTYGARDEN Women's High Waisted Wide Leg Dress Pants | Business Casual Slack Trousers,Flowy Pleated Palazzo Pants,with Pockets,Professional Interview Outfits,Office Work Clothes",
-      "image_url": "https://m.media-amazon.com/images/I/61ahBiR1O6L.jpg",
+      "title": "Facogoo Satin Wide Leg Dress Pants Silk Flowy Long Trousers for Women | Elastic Waist, Pull On, Dressy Outfits, Going Out, Fall Winter Palazzo Pants",
+      "image_url": "https://m.media-amazon.com/images/I/61tD2VfhtvL.jpg",
       "heat_score": 88,
       "tags": [
         "Amazon Bestseller",
         "Pants & Jeans",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's High Waisted Wide Leg Dress Pants Business Casual Slack Trousers, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Facogoo Satin Wide Leg Dress Pants Silk Flowy Long Trousers for Women, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-pants-7",
@@ -464,15 +124,15 @@
       "category_key": "pants",
       "category_name": "裤装与牛仔",
       "category_en": "Pants & Jeans",
-      "title": "Lee Women's Wrinkle Free Relaxed Fit Straight Leg Pant",
-      "image_url": "https://m.media-amazon.com/images/I/71qQHk-z-bL.jpg",
+      "title": "PRETTYGARDEN Women's High Waisted Wide Leg Dress Pants | Business Casual Slack Trousers,Flowy Pleated Palazzo Pants,with Pockets,Professional Interview Outfits,Office Work Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/61ahBiR1O6L.jpg",
       "heat_score": 86,
       "tags": [
         "Amazon Bestseller",
         "Pants & Jeans",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Lee Women's Wrinkle Free Relaxed Fit Straight Leg Pant, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's High Waisted Wide Leg Dress Pants Business Casual Slack Trousers, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-pants-8",
@@ -481,15 +141,15 @@
       "category_key": "pants",
       "category_name": "裤装与牛仔",
       "category_en": "Pants & Jeans",
-      "title": "Facogoo Satin Wide Leg Dress Pants Silk Flowy Long Trousers for Women | Elastic Waist, Pull On, Dressy Outfits, Going Out, Fall Winter Palazzo Pants",
-      "image_url": "https://m.media-amazon.com/images/I/51eN4dDsJgL.jpg",
+      "title": "Lee Women's Wrinkle Free Relaxed Fit Straight Leg Pant",
+      "image_url": "https://m.media-amazon.com/images/I/71qQHk-z-bL.jpg",
       "heat_score": 84,
       "tags": [
         "Amazon Bestseller",
         "Pants & Jeans",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Facogoo Satin Wide Leg Dress Pants Silk Flowy Long Trousers for Women, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Lee Women's Wrinkle Free Relaxed Fit Straight Leg Pant, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-pants-9",
@@ -515,26 +175,9 @@
       "category_key": "pants",
       "category_name": "裤装与牛仔",
       "category_en": "Pants & Jeans",
-      "title": "Walifrey Wide Leg Sweatpants for Women with Pockets | Baggy Track Pants with Drawstring for Joggers Casual Wear Night Out Pants",
-      "image_url": "https://m.media-amazon.com/images/I/51auPxELXXL.jpg",
-      "heat_score": 80,
-      "tags": [
-        "Amazon Bestseller",
-        "Pants & Jeans",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Walifrey Wide Leg Sweatpants for Women with Pockets Baggy Track Pants with, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-pants-11",
-      "rank": 11,
-      "platform": "Amazon Fashion",
-      "category_key": "pants",
-      "category_name": "裤装与牛仔",
-      "category_en": "Pants & Jeans",
       "title": "iChosy Women's Stretch Straight Leg Dress Work Pants Business Casual Slacks | Office Trousers, Stretch Waistband, Functional Front Pockets, Breathable Fabric, Belt Loops, Multiple Inseam Lengths",
       "image_url": "https://m.media-amazon.com/images/I/61dRugKpJsL.jpg",
-      "heat_score": 78,
+      "heat_score": 80,
       "tags": [
         "Amazon Bestseller",
         "Pants & Jeans",
@@ -543,117 +186,15 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing iChosy Women's Stretch Straight Leg Dress Work Pants Business Casual Slacks Office, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-pants-12",
-      "rank": 12,
-      "platform": "Amazon Fashion",
-      "category_key": "pants",
-      "category_name": "裤装与牛仔",
-      "category_en": "Pants & Jeans",
-      "title": "Hybrid & Company Womens Hyper Ultra Stretch Comfy Skinny Leg Work Casual Pants",
-      "image_url": "https://m.media-amazon.com/images/I/51fEBcyRNEL.jpg",
-      "heat_score": 76,
-      "tags": [
-        "Amazon Bestseller",
-        "Pants & Jeans",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Hybrid & Company Womens Hyper Ultra Stretch Comfy Skinny Leg Work Casual, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-pants-13",
-      "rank": 13,
-      "platform": "Amazon Fashion",
-      "category_key": "pants",
-      "category_name": "裤装与牛仔",
-      "category_en": "Pants & Jeans",
-      "title": "DLOODA Stretchy Dress Pants Women High Waisted Pull On Work Pants Office | Straight Leg Business Casual Slacks,Elastic Waist Dressy Trousers,Pockets,Professional Outfits,Business Travel,Daily Wear",
-      "image_url": "https://m.media-amazon.com/images/I/51vboW+Z+ML.jpg",
-      "heat_score": 74,
-      "tags": [
-        "Amazon Bestseller",
-        "Pants & Jeans",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing DLOODA Stretchy Dress Pants Women High Waisted Pull On Work Pants Office, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-pants-14",
-      "rank": 14,
-      "platform": "Amazon Fashion",
-      "category_key": "pants",
-      "category_name": "裤装与牛仔",
-      "category_en": "Pants & Jeans",
-      "title": "G4Free EverGoing Women's Wide Leg Dress Pants with Pockets Belt Loops | Faux Fly, 4-Way Stretch, Moisture Wicking, Soft Comfortable, Decorative Back Pockets, Work Office Clothes, Teacher Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/51TY0gsFoVL.jpg",
-      "heat_score": 72,
-      "tags": [
-        "Amazon Bestseller",
-        "Pants & Jeans",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing G4Free EverGoing Women's Wide Leg Dress Pants with Pockets Belt Loops Faux, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-pants-15",
-      "rank": 15,
-      "platform": "Amazon Fashion",
-      "category_key": "pants",
-      "category_name": "裤装与牛仔",
-      "category_en": "Pants & Jeans",
-      "title": "KIRUNDO Wide Leg Pants For Women 2026 Dressy High Waisted Button Trousers | Elastic Waist,Soft Business Casual Palazzo Work Pant,Flowy Pleated Slacks With Pockets, Trendy Daily Wear Travel Fall Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/51hjVVDocsL.jpg",
-      "heat_score": 70,
-      "tags": [
-        "Amazon Bestseller",
-        "Pants & Jeans",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing KIRUNDO Wide Leg Pants For Women 2026 Dressy High Waisted Button Trousers, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-pants-16",
-      "rank": 16,
-      "platform": "Amazon Fashion",
-      "category_key": "pants",
-      "category_name": "裤装与牛仔",
-      "category_en": "Pants & Jeans",
-      "title": "Hixiaohe Wide Leg Taffeta Pants for Women Cropped Ankle Length Satin Pants | Back Elastic High Waist with Drawstring, Straight Leg Trousers, Like Satin Lustrous Fabric, Dressy Casual & Formal Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/71NZ9+jn9mL.jpg",
-      "heat_score": 68,
-      "tags": [
-        "Amazon Bestseller",
-        "Pants & Jeans",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Hixiaohe Wide Leg Taffeta Pants for Women Cropped Ankle Length Satin Pants, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-pants-17",
-      "rank": 17,
-      "platform": "Amazon Fashion",
-      "category_key": "pants",
-      "category_name": "裤装与牛仔",
-      "category_en": "Pants & Jeans",
-      "title": "BTFBM Wide Leg Dress Pants Women Business Casual Outfits | High Waisted Palazzo Pants, Front Pleated, Button Zip Up Closure, Office Work Trousers With Pocket, Summer Fall Outfits 2026",
-      "image_url": "https://m.media-amazon.com/images/I/51tTvwP9OkL.jpg",
-      "heat_score": 66,
-      "tags": [
-        "Amazon Bestseller",
-        "Pants & Jeans",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing BTFBM Wide Leg Dress Pants Women Business Casual Outfits High Waisted Palazzo, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-pants-18",
-      "rank": 18,
+      "id": "amz-pants-11",
+      "rank": 11,
       "platform": "Amazon Fashion",
       "category_key": "pants",
       "category_name": "裤装与牛仔",
       "category_en": "Pants & Jeans",
       "title": "JEKAOYI Womens Dress Pants Stretchy High Waisted Pull On Work Slacks | Slim Fit Straight Leg, Elastic Waist, Pockets, Decorative Button, Business Casual Style, Suitable for Office",
       "image_url": "https://m.media-amazon.com/images/I/31y0kS05TlL.jpg",
-      "heat_score": 64,
+      "heat_score": 78,
       "tags": [
         "Amazon Bestseller",
         "Pants & Jeans",
@@ -662,15 +203,100 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing JEKAOYI Womens Dress Pants Stretchy High Waisted Pull On Work Slacks Slim, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-pants-19",
-      "rank": 19,
+      "id": "amz-pants-12",
+      "rank": 12,
+      "platform": "Amazon Fashion",
+      "category_key": "pants",
+      "category_name": "裤装与牛仔",
+      "category_en": "Pants & Jeans",
+      "title": "Hixiaohe Wide Leg Taffeta Pants for Women Cropped Ankle Length Satin Pants | Back Elastic High Waist with Drawstring, Straight Leg Trousers, Like Satin Lustrous Fabric, Dressy Casual & Formal Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/71NZ9+jn9mL.jpg",
+      "heat_score": 76,
+      "tags": [
+        "Amazon Bestseller",
+        "Pants & Jeans",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Hixiaohe Wide Leg Taffeta Pants for Women Cropped Ankle Length Satin Pants, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-pants-13",
+      "rank": 13,
+      "platform": "Amazon Fashion",
+      "category_key": "pants",
+      "category_name": "裤装与牛仔",
+      "category_en": "Pants & Jeans",
+      "title": "Walifrey Wide Leg Sweatpants for Women with Pockets | Baggy Track Pants with Drawstring for Joggers Casual Wear Night Out Pants",
+      "image_url": "https://m.media-amazon.com/images/I/51auPxELXXL.jpg",
+      "heat_score": 74,
+      "tags": [
+        "Amazon Bestseller",
+        "Pants & Jeans",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Walifrey Wide Leg Sweatpants for Women with Pockets Baggy Track Pants with, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-pants-14",
+      "rank": 14,
+      "platform": "Amazon Fashion",
+      "category_key": "pants",
+      "category_name": "裤装与牛仔",
+      "category_en": "Pants & Jeans",
+      "title": "Hybrid & Company Womens Hyper Ultra Stretch Comfy Skinny Leg Work Casual Pants",
+      "image_url": "https://m.media-amazon.com/images/I/51fEBcyRNEL.jpg",
+      "heat_score": 72,
+      "tags": [
+        "Amazon Bestseller",
+        "Pants & Jeans",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Hybrid & Company Womens Hyper Ultra Stretch Comfy Skinny Leg Work Casual, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-pants-15",
+      "rank": 15,
+      "platform": "Amazon Fashion",
+      "category_key": "pants",
+      "category_name": "裤装与牛仔",
+      "category_en": "Pants & Jeans",
+      "title": "G4Free EverGoing Women's Wide Leg Dress Pants with Pockets Belt Loops | Faux Fly, 4-Way Stretch, Moisture Wicking, Soft Comfortable, Decorative Back Pockets, Work Office Clothes, Teacher Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/51TY0gsFoVL.jpg",
+      "heat_score": 70,
+      "tags": [
+        "Amazon Bestseller",
+        "Pants & Jeans",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing G4Free EverGoing Women's Wide Leg Dress Pants with Pockets Belt Loops Faux, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-pants-16",
+      "rank": 16,
+      "platform": "Amazon Fashion",
+      "category_key": "pants",
+      "category_name": "裤装与牛仔",
+      "category_en": "Pants & Jeans",
+      "title": "KIRUNDO Wide Leg Pants For Women 2026 Dressy High Waisted Button Trousers | Elastic Waist,Soft Business Casual Palazzo Work Pant,Flowy Pleated Slacks With Pockets, Trendy Daily Wear Travel Fall Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/51hjVVDocsL.jpg",
+      "heat_score": 68,
+      "tags": [
+        "Amazon Bestseller",
+        "Pants & Jeans",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing KIRUNDO Wide Leg Pants For Women 2026 Dressy High Waisted Button Trousers, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-pants-17",
+      "rank": 17,
       "platform": "Amazon Fashion",
       "category_key": "pants",
       "category_name": "裤装与牛仔",
       "category_en": "Pants & Jeans",
       "title": "Sampeel Wide Leg Pants Woman High Waist Trousers with Pockets Casual Lounge",
       "image_url": "https://m.media-amazon.com/images/I/71LXAwyTqJL.jpg",
-      "heat_score": 62,
+      "heat_score": 66,
       "tags": [
         "Amazon Bestseller",
         "Pants & Jeans",
@@ -679,15 +305,32 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Sampeel Wide Leg Pants Woman High Waist Trousers with Pockets Casual Lounge, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-pants-20",
-      "rank": 20,
+      "id": "amz-pants-18",
+      "rank": 18,
+      "platform": "Amazon Fashion",
+      "category_key": "pants",
+      "category_name": "裤装与牛仔",
+      "category_en": "Pants & Jeans",
+      "title": "BTFBM Wide Leg Dress Pants Women Business Casual Outfits | High Waisted Palazzo Pants, Front Pleated, Button Zip Up Closure, Office Work Trousers With Pocket, Summer Fall Outfits 2026",
+      "image_url": "https://m.media-amazon.com/images/I/51tTvwP9OkL.jpg",
+      "heat_score": 64,
+      "tags": [
+        "Amazon Bestseller",
+        "Pants & Jeans",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing BTFBM Wide Leg Dress Pants Women Business Casual Outfits High Waisted Palazzo, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-pants-19",
+      "rank": 19,
       "platform": "Amazon Fashion",
       "category_key": "pants",
       "category_name": "裤装与牛仔",
       "category_en": "Pants & Jeans",
       "title": "Lee Women's Wrinkle Free Mid Rise Bootcut Pant",
       "image_url": "https://m.media-amazon.com/images/I/51+Hj5E+QcL.jpg",
-      "heat_score": 60,
+      "heat_score": 62,
       "tags": [
         "Amazon Bestseller",
         "Pants & Jeans",
@@ -696,344 +339,21 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Lee Women's Wrinkle Free Mid Rise Bootcut Pant, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-activewear-1",
-      "rank": 1,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "PINSPARK 2 Piece Sets for Women 1/2 Zip Sweatsuit 2026 Matching Outfit Fall | Lightweight Air Layer Fabric, Loose Fit Sweatshirt, Straight Leg Pants with Pockets, Soft Lounge Sets, Airport Outfits Women",
-      "image_url": "https://m.media-amazon.com/images/I/61F5pYZVHbL.jpg",
-      "heat_score": 98,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women 1/2 Zip Sweatsuit 2026 Matching Outfit, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-2",
-      "rank": 2,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "AUTOMET Womens 2 Piece Lounge Sets Fall Outfits Matching Sweat Sets | Oversized Hoodies,Kangaroo Pocket,Drop Shoulder,Side Pockets Sweatpants",
-      "image_url": "https://m.media-amazon.com/images/I/61F6LYSKraL.jpg",
-      "heat_score": 96,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Womens 2 Piece Lounge Sets Fall Outfits Matching Sweat Sets Oversized, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-3",
-      "rank": 3,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "PINSPARK 2 Piece Sets for Women 1/4 Zip Lounge Matching Set Fall Outfits | Petite& Regular& Tall, Oversized Sweatshirt, Wide Leg Pants with Drawstring Pockets, Sweatsuit, 2026 Travel Airport Tracksuit",
-      "image_url": "https://m.media-amazon.com/images/I/61r3OFiEKUL.jpg",
-      "heat_score": 94,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women 1/4 Zip Lounge Matching Set Fall, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-4",
-      "rank": 4,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "PRETTYGARDEN 2 Piece Lounge Sets for Women Matching Sweatsuits | Oversized Hoodies & Baggy Wide Leg Sweatpants,Casual Sweat Set,Workout Tracksuit,Airport Travel Outfits,Fashion Fall Clothes",
-      "image_url": "https://m.media-amazon.com/images/I/61XazXX6TIL.jpg",
-      "heat_score": 92,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN 2 Piece Lounge Sets for Women Matching Sweatsuits Oversized Hoodies &, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-5",
-      "rank": 5,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "ANRABESS Women 2 Piece Set Sweatsuits Lounge Fall Outfits | Quarter Zip Pullover Wide Leg Pants & Pockets Matching Set,Casual Travel Fashion Airport Vacation Clothing,Sweat Track Suits",
-      "image_url": "https://m.media-amazon.com/images/I/51RqYmL9tML.jpg",
-      "heat_score": 90,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing ANRABESS Women 2 Piece Set Sweatsuits Lounge Fall Outfits Quarter Zip Pullover, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-6",
-      "rank": 6,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "Tanming Womens 2 Piece Outfit Sweater Lounge Sets Tracksuits | Two Piece Matching Sets, Long Sleeve Knit Top, Wide Leg Flowy Pant, Fall Winter Clothes, Travel Airport Vacation Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/61Pf7iG8U2L.jpg",
-      "heat_score": 88,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Tanming Womens 2 Piece Outfit Sweater Lounge Sets Tracksuits Two Piece Matching, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-7",
-      "rank": 7,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "PRETTYGARDEN Women's 2 Piece Matching Lounge Set Sweatsuits | Zip Up Sweatshirt, Long Sleeve Pullover Tops, Elastic Waist Drawstring, Wide Leg Pants Pocket, Fall Tracksuit, Spring Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/61mVGvGfGKL.jpg",
-      "heat_score": 86,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's 2 Piece Matching Lounge Set Sweatsuits Zip Up Sweatshirt Long, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-8",
-      "rank": 8,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "XIEERDUO Sweatsuits Women 2 Piece Outfit Matching Lounge Sets Fall Outfits 2025 Fashion Clothing Crewneck Track Suits",
-      "image_url": "https://m.media-amazon.com/images/I/519ToowF-eL.jpg",
-      "heat_score": 84,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing XIEERDUO Sweatsuits Women 2 Piece Outfit Matching Lounge Sets Fall Outfits 2025, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-9",
-      "rank": 9,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "Workout Sets for Women 2 Pieces Seamless Yoga Legging Removable Bra Padding | Two Piece High-Waisted Butter Soft Activewear Plus Size Clothing Deportivo Para Mujer, Sports Supportive Cute Casual Clothes",
-      "image_url": "https://m.media-amazon.com/images/I/61+WyxIzCGL.jpg",
-      "heat_score": 82,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Workout Sets for Women 2 Pieces Seamless Yoga Legging Removable Bra Padding, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-10",
-      "rank": 10,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "AUTOMET Womens Sweatsuits 2 Piece Lounge Matching Sweat Sets Fall Outfits | Lightweight Travel Airport Tracksuits, Soft Comfy Loungewear 2026, Casual Crewneck Sweatshirts & Flowy Wide Leg Pants",
-      "image_url": "https://m.media-amazon.com/images/I/51JUbYXyK3L.jpg",
-      "heat_score": 80,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Womens Sweatsuits 2 Piece Lounge Matching Sweat Sets Fall Outfits Lightweight, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-11",
-      "rank": 11,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "AUTOMET Women's Sweatsuits 2 Piece Outfits Lounge Sets | Cozy Airport Outfits,Casual Sweat Sets for Fall and Winter,Half Zip Pullover and Baggy Sweatpants with Pockets",
-      "image_url": "https://m.media-amazon.com/images/I/517TIPa2UML.jpg",
-      "heat_score": 78,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Women's Sweatsuits 2 Piece Outfits Lounge Sets Cozy Airport Outfits Casual, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-12",
-      "rank": 12,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "PINSPARK 2 Piece Sets for Women Long Sleeve Half Zip Tracksuit Lounge Sets | Luxury & Coziness Fabric, Kangaroo Pocket Sweatshirt, Drawstring Joggers Pants,2026 Fall Travel Outfits Matching Set",
-      "image_url": "https://m.media-amazon.com/images/I/61UjOsZR9bL.jpg",
-      "heat_score": 76,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women Long Sleeve Half Zip Tracksuit Lounge, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-13",
-      "rank": 13,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "AUTOMET Womens Mock Neck 2 Piece Lounge Sweat Sets Matching Fall Fashion | Drawstring Sweatshirts,Wide Leg Sweatpants,Elastic Waistband,Side Pockets",
-      "image_url": "https://m.media-amazon.com/images/I/51Qw080cioL.jpg",
-      "heat_score": 74,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Womens Mock Neck 2 Piece Lounge Sweat Sets Matching Fall Fashion, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-14",
-      "rank": 14,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "JUICICI Two Piece Sets for Women Striped Lounge Set Airport Travel Outfits | Loung Sets,Fall Fashion Clothing,Two Piece Sweatsuits,Airport Travel,Teacher Outfits,Vacation,Casual Track Suits,Loungewear",
-      "image_url": "https://m.media-amazon.com/images/I/71vtq0BJlhL.jpg",
-      "heat_score": 72,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing JUICICI Two Piece Sets for Women Striped Lounge Set Airport Travel Outfits, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-15",
-      "rank": 15,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "Aloodor Sweatsuit for Women 2 Piece Outfits for Womens Crewneck Sweatshirts Pullover",
-      "image_url": "https://m.media-amazon.com/images/I/616ZjG4+MoL.jpg",
-      "heat_score": 70,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Aloodor Sweatsuit for Women 2 Piece Outfits for Womens Crewneck Sweatshirts Pullover, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-16",
-      "rank": 16,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "Trendy Queen Womens 2 Piece Lounge Sweat Sets Fall Matching Sweatsuits 2026 | Soft Fleece Interior, Chic Drop Shoulder, Travel Fashion Matching, Wide Leg Draping, Elastic Waistband, Deep Side Pockets",
-      "image_url": "https://m.media-amazon.com/images/I/61b3+llx1-L.jpg",
-      "heat_score": 68,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens 2 Piece Lounge Sweat Sets Fall Matching Sweatsuits 2026, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-17",
-      "rank": 17,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "PINSPARK 2 Piece Sets for Women Two-Way Zip Top Wide Leg Pants Tracksuit | Regular & Petite,Kangaroo Pockets,Stand Collar,Breathable,Luxurious,Lounge,Travel,Athleisure,Vacation",
-      "image_url": "https://m.media-amazon.com/images/I/619-k7dnmoL.jpg",
-      "heat_score": 66,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women Two-Way Zip Top Wide Leg Pants, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-18",
-      "rank": 18,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "Trendy Queen Women's Mock Neck 2 Piece Sweat Sets Sweatsuits Fall Outfits | Two Piece Matching Set, Airport Travel Outfits, Fall Winter Fashion Clothes 2026, Oversized Sweatshirts & Wide Leg Sweatpants",
-      "image_url": "https://m.media-amazon.com/images/I/61-DZ19Gx3L.jpg",
-      "heat_score": 64,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Women's Mock Neck 2 Piece Sweat Sets Sweatsuits Fall Outfits, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-19",
-      "rank": 19,
-      "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "WIHOLL Two Piece Outfits for Women Lounge Sets Button Down Sweatshirt Sweatpants Sweatsuits Set with Pockets",
-      "image_url": "https://m.media-amazon.com/images/I/61w2GrEWZ9L.jpg",
-      "heat_score": 62,
-      "tags": [
-        "Amazon Bestseller",
-        "Activewear & Sets",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing WIHOLL Two Piece Outfits for Women Lounge Sets Button Down Sweatshirt Sweatpants, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-activewear-20",
+      "id": "amz-pants-20",
       "rank": 20,
       "platform": "Amazon Fashion",
-      "category_key": "activewear",
-      "category_name": "运动与套装",
-      "category_en": "Activewear & Sets",
-      "title": "ABOCIW Layered Workout Sets for Women 2 Piece Polka Dot Sports Bra High Waist Shorts Gym Active Yoga Pilates Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/61stEW4eilL.jpg",
+      "category_key": "pants",
+      "category_name": "裤装与牛仔",
+      "category_en": "Pants & Jeans",
+      "title": "Lepunuo Cargo Pants for Women High Waisted Casual Pants Baggy Stretchy Wide Leg Y2K Streetwear with 6 Pockets",
+      "image_url": "https://m.media-amazon.com/images/I/5164CQMEFcL.jpg",
       "heat_score": 60,
       "tags": [
         "Amazon Bestseller",
-        "Activewear & Sets",
+        "Pants & Jeans",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing ABOCIW Layered Workout Sets for Women 2 Piece Polka Dot Sports Bra, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Lepunuo Cargo Pants for Women High Waisted Casual Pants Baggy Stretchy Wide, high-end Pants & Jeans editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-swimwear-1",
@@ -1076,43 +396,9 @@
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "CHICGAL Womens Floral Kimono Cardigan Beach Cover Up Casual Summer Tops | 2026 Puff Sleeve Open Front Chiffon Outfit,Hawaiian Shirt,Beach Vacation Swimwear, Plus Top,Boho ladies Blouse,Cruise Resort",
-      "image_url": "https://m.media-amazon.com/images/I/81TuXAVY6BL.jpg",
-      "heat_score": 94,
-      "tags": [
-        "Amazon Bestseller",
-        "Swimwear & Beach",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing CHICGAL Womens Floral Kimono Cardigan Beach Cover Up Casual Summer Tops 2026, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-swimwear-4",
-      "rank": 4,
-      "platform": "Amazon Fashion",
-      "category_key": "swimwear",
-      "category_name": "女士泳装与沙滩服",
-      "category_en": "Swimwear & Beach",
-      "title": "Women's Tummy Control One Piece Swimsuit Push Up Full Coverage Bathing Suit | V-Neck Twist Front, Low-Back Design, Adjustable Straps, Removable Pads, Full Coverage, Long-Torso Fit, Beach and Pool Days",
-      "image_url": "https://m.media-amazon.com/images/I/61rOq5G9G8L.jpg",
-      "heat_score": 92,
-      "tags": [
-        "Amazon Bestseller",
-        "Swimwear & Beach",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Women's Tummy Control One Piece Swimsuit Push Up Full Coverage Bathing Suit, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-swimwear-5",
-      "rank": 5,
-      "platform": "Amazon Fashion",
-      "category_key": "swimwear",
-      "category_name": "女士泳装与沙滩服",
-      "category_en": "Swimwear & Beach",
       "title": "Moo Moos for Women Kaftan Dresses+Scarf for Women Plus Size Bathing Suit Cover up Caftan Maxi Beach Dresses",
       "image_url": "https://m.media-amazon.com/images/I/61b6SWh9z9L.jpg",
-      "heat_score": 90,
+      "heat_score": 94,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
@@ -1121,21 +407,55 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Moo Moos for Women Kaftan Dresses+Scarf for Women Plus Size Bathing Suit, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
+      "id": "amz-swimwear-4",
+      "rank": 4,
+      "platform": "Amazon Fashion",
+      "category_key": "swimwear",
+      "category_name": "女士泳装与沙滩服",
+      "category_en": "Swimwear & Beach",
+      "title": "CHICGAL Womens Floral Kimono Cardigan Beach Cover Up Casual Summer Tops | 2026 Puff Sleeve Open Front Chiffon Outfit,Hawaiian Shirt,Beach Vacation Swimwear, Plus Top,Boho ladies Blouse,Cruise Resort",
+      "image_url": "https://m.media-amazon.com/images/I/81QmYmbz-SL.jpg",
+      "heat_score": 92,
+      "tags": [
+        "Amazon Bestseller",
+        "Swimwear & Beach",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing CHICGAL Womens Floral Kimono Cardigan Beach Cover Up Casual Summer Tops 2026, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-swimwear-5",
+      "rank": 5,
+      "platform": "Amazon Fashion",
+      "category_key": "swimwear",
+      "category_name": "女士泳装与沙滩服",
+      "category_en": "Swimwear & Beach",
+      "title": "Women's Tummy Control One Piece Swimsuit Push Up Full Coverage Bathing Suit | V-Neck Twist Front, Low-Back Design, Adjustable Straps, Removable Pads, Full Coverage, Long-Torso Fit, Beach and Pool Days",
+      "image_url": "https://m.media-amazon.com/images/I/61rOq5G9G8L.jpg",
+      "heat_score": 90,
+      "tags": [
+        "Amazon Bestseller",
+        "Swimwear & Beach",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Women's Tummy Control One Piece Swimsuit Push Up Full Coverage Bathing Suit, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
       "id": "amz-swimwear-6",
       "rank": 6,
       "platform": "Amazon Fashion",
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "Blooming Jelly Women Mesh One Piece Swim Dress Tummy Control Swimsuit | Sheer Sarong Wraps Modest Bathing Suit V Neck Swimdress Slimming Swimming Suits Drawstring Swimsuits",
-      "image_url": "https://m.media-amazon.com/images/I/811Ph1h4rjL.jpg",
+      "title": "IMAGEKOPE Kaftan Dresses for Women Plus Size Moo Moos Batwing Caftan Mumu | Lightweight Viscose Muumuu with V Neck, Tie Dye and Boho Prints, Nightgown, House Dress, Loungewear, Beach Swimsuit Cover Up",
+      "image_url": "https://m.media-amazon.com/images/I/61miE3qX03L.jpg",
       "heat_score": 88,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Blooming Jelly Women Mesh One Piece Swim Dress Tummy Control Swimsuit Sheer, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing IMAGEKOPE Kaftan Dresses for Women Plus Size Moo Moos Batwing Caftan Mumu, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-swimwear-7",
@@ -1144,15 +464,15 @@
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "IMAGEKOPE Kaftan Dresses for Women Plus Size Moo Moos Batwing Caftan Mumu | Lightweight Viscose Muumuu with V Neck, Tie Dye and Boho Prints, Nightgown, House Dress, Loungewear, Beach Swimsuit Cover Up",
-      "image_url": "https://m.media-amazon.com/images/I/61miE3qX03L.jpg",
+      "title": "Blooming Jelly Women Mesh One Piece Swim Dress Tummy Control Swimsuit | Sheer Sarong Wraps Modest Bathing Suit V Neck Swimdress Slimming Swimming Suits Drawstring Swimsuits",
+      "image_url": "https://m.media-amazon.com/images/I/811Ph1h4rjL.jpg",
       "heat_score": 86,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing IMAGEKOPE Kaftan Dresses for Women Plus Size Moo Moos Batwing Caftan Mumu, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Blooming Jelly Women Mesh One Piece Swim Dress Tummy Control Swimsuit Sheer, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-swimwear-8",
@@ -1179,7 +499,7 @@
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
       "title": "Holipick Women Tummy Control One Piece Swimsuits Strapless Swimwear | Chic Bandeau, Ruched Front, Full Coverage, Push Up Removable Pads, Removable Halter Straps, Beach Pool Resort",
-      "image_url": "https://m.media-amazon.com/images/I/71Hfh-9gHoL.jpg",
+      "image_url": "https://m.media-amazon.com/images/I/71tIvF3DKbL.jpg",
       "heat_score": 82,
       "tags": [
         "Amazon Bestseller",
@@ -1212,60 +532,9 @@
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "Blooming Jelly Womens High Waisted Bikini Sets Tummy Control Swimsuits 2026 | Cross Tops, Crisscross Back Bathing Suit, Drawstring Sides Swim Suit, Tie Back, Adjustable Straps, Removable Padding, Beach",
-      "image_url": "https://m.media-amazon.com/images/I/816fLv1fH8L.jpg",
-      "heat_score": 78,
-      "tags": [
-        "Amazon Bestseller",
-        "Swimwear & Beach",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Blooming Jelly Womens High Waisted Bikini Sets Tummy Control Swimsuits 2026 Cross, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-swimwear-12",
-      "rank": 12,
-      "platform": "Amazon Fashion",
-      "category_key": "swimwear",
-      "category_name": "女士泳装与沙滩服",
-      "category_en": "Swimwear & Beach",
-      "title": "BMJL Womens One Piece Swimsuits Swim Dress Cute Tummy Control Bathing Suit | Sporty color block,modest swimsuits for women,bathing suit with skirt,swim suits for women 2026 tummy control",
-      "image_url": "https://m.media-amazon.com/images/I/71yLDmJTUzL.jpg",
-      "heat_score": 76,
-      "tags": [
-        "Amazon Bestseller",
-        "Swimwear & Beach",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing BMJL Womens One Piece Swimsuits Swim Dress Cute Tummy Control Bathing Suit, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-swimwear-13",
-      "rank": 13,
-      "platform": "Amazon Fashion",
-      "category_key": "swimwear",
-      "category_name": "女士泳装与沙滩服",
-      "category_en": "Swimwear & Beach",
-      "title": "IUGA Long Sleeve Workout Tops for Women UPF 50+ Rash Guard Athletic Shirts | Quick Dry Fabric, Hiking Running Swimming Athletic, Moisture Wicking Stretch, Two Pocket Design, Outdoor Active Wear",
-      "image_url": "https://m.media-amazon.com/images/I/61Ans80h3AL.jpg",
-      "heat_score": 74,
-      "tags": [
-        "Amazon Bestseller",
-        "Swimwear & Beach",
-        "Spring/Summer 2026"
-      ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing IUGA Long Sleeve Workout Tops for Women UPF 50+ Rash Guard Athletic, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
-    },
-    {
-      "id": "amz-swimwear-14",
-      "rank": 14,
-      "platform": "Amazon Fashion",
-      "category_key": "swimwear",
-      "category_name": "女士泳装与沙滩服",
-      "category_en": "Swimwear & Beach",
       "title": "Holipick Women's Triangle Bikini Two Piece Halter Tie Side Bathing Suit | Adjustable halter neck for a custom fit. Side ties elongate legs and flatter hips.",
       "image_url": "https://m.media-amazon.com/images/I/61WYrgO2jCL.jpg",
-      "heat_score": 72,
+      "heat_score": 78,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
@@ -1274,21 +543,72 @@
       "prompt_recipe": "commercial fashion catalog photography of a model wearing Holipick Women's Triangle Bikini Two Piece Halter Tie Side Bathing Suit Adjustable, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
+      "id": "amz-swimwear-12",
+      "rank": 12,
+      "platform": "Amazon Fashion",
+      "category_key": "swimwear",
+      "category_name": "女士泳装与沙滩服",
+      "category_en": "Swimwear & Beach",
+      "title": "KEYLORTING Plus Size Kaftan Dress Women, African Moo Moo Print Caftan, Batwing Dress, Beach Cover Up for Party and Loungewear",
+      "image_url": "https://m.media-amazon.com/images/I/71LXGeqnOVL.jpg",
+      "heat_score": 76,
+      "tags": [
+        "Amazon Bestseller",
+        "Swimwear & Beach",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing KEYLORTING Plus Size Kaftan Dress Women African Moo Moo Print Caftan Batwing, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-swimwear-13",
+      "rank": 13,
+      "platform": "Amazon Fashion",
+      "category_key": "swimwear",
+      "category_name": "女士泳装与沙滩服",
+      "category_en": "Swimwear & Beach",
+      "title": "Blooming Jelly Womens High Waisted Bikini Sets Tummy Control Swimsuits 2026 | Cross Tops, Crisscross Back Bathing Suit, Drawstring Sides Swim Suit, Tie Back, Adjustable Straps, Removable Padding, Beach",
+      "image_url": "https://m.media-amazon.com/images/I/816fLv1fH8L.jpg",
+      "heat_score": 74,
+      "tags": [
+        "Amazon Bestseller",
+        "Swimwear & Beach",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Blooming Jelly Womens High Waisted Bikini Sets Tummy Control Swimsuits 2026 Cross, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
+      "id": "amz-swimwear-14",
+      "rank": 14,
+      "platform": "Amazon Fashion",
+      "category_key": "swimwear",
+      "category_name": "女士泳装与沙滩服",
+      "category_en": "Swimwear & Beach",
+      "title": "Yanziliu Women Kaftan Dresses Plus Size V-Neck Batwing Sleeves Beach Cover Up Summer Floral Print Caftan Dress",
+      "image_url": "https://m.media-amazon.com/images/I/81-f8BOsHsL.jpg",
+      "heat_score": 72,
+      "tags": [
+        "Amazon Bestseller",
+        "Swimwear & Beach",
+        "Spring/Summer 2026"
+      ],
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Yanziliu Women Kaftan Dresses Plus Size V-Neck Batwing Sleeves Beach Cover Up, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+    },
+    {
       "id": "amz-swimwear-15",
       "rank": 15,
       "platform": "Amazon Fashion",
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "Women's 3 Piece Tankini Swimsuit Tummy Control with Bra Pocket Boy Shorts | Modest Bathing Suit, Athletic Style, Strappy-Back Support, High-Waist Fit, Built-In Brief, Side Pockets, Beach Swim Days",
-      "image_url": "https://m.media-amazon.com/images/I/716MQ9pXRnL.jpg",
+      "title": "BMJL Womens One Piece Swimsuits Swim Dress Cute Tummy Control Bathing Suit | Sporty color block,modest swimsuits for women,bathing suit with skirt,swim suits for women 2026 tummy control",
+      "image_url": "https://m.media-amazon.com/images/I/71yLDmJTUzL.jpg",
       "heat_score": 70,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Women's 3 Piece Tankini Swimsuit Tummy Control with Bra Pocket Boy Shorts, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing BMJL Womens One Piece Swimsuits Swim Dress Cute Tummy Control Bathing Suit, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-swimwear-16",
@@ -1297,15 +617,15 @@
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "Vicarly Women Poncho Shawl Top Beach Cover Up 3XS-6XL | Sheer Vacation Festival Swimsuit Crochet Knit Mesh Plus Shrug Cape Y2K Asymmetrica Off the Shoulder Boho Summer Concert Rave",
-      "image_url": "https://m.media-amazon.com/images/I/6175qQTzcZL.jpg",
+      "title": "IUGA Long Sleeve Workout Tops for Women UPF 50+ Rash Guard Athletic Shirts | Quick Dry Fabric, Hiking Running Swimming Athletic, Moisture Wicking Stretch, Two Pocket Design, Outdoor Active Wear",
+      "image_url": "https://m.media-amazon.com/images/I/61Ans80h3AL.jpg",
       "heat_score": 68,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Vicarly Women Poncho Shawl Top Beach Cover Up 3XS-6XL Sheer Vacation Festival, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing IUGA Long Sleeve Workout Tops for Women UPF 50+ Rash Guard Athletic, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-swimwear-17",
@@ -1331,15 +651,15 @@
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "Summer Mae Women's Tankini Swimsuits Tummy Control Modest Bathing Suits | Two Piece Swimwear with Pockets,Plus Size High-Waist Athletic Swimshorts,Built in Bra,Beach& Casual Outing",
-      "image_url": "https://m.media-amazon.com/images/I/61JPeLye9ZL.jpg",
+      "title": "Vicarly Women Poncho Shawl Top Beach Cover Up 3XS-6XL | Sheer Vacation Festival Swimsuit Crochet Knit Mesh Plus Shrug Cape Y2K Asymmetrica Off the Shoulder Boho Summer Concert Rave",
+      "image_url": "https://m.media-amazon.com/images/I/6175qQTzcZL.jpg",
       "heat_score": 64,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Summer Mae Women's Tankini Swimsuits Tummy Control Modest Bathing Suits Two Piece, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Vicarly Women Poncho Shawl Top Beach Cover Up 3XS-6XL Sheer Vacation Festival, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-swimwear-19",
@@ -1348,15 +668,15 @@
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "Yanziliu Women Kaftan Dresses Plus Size V-Neck Batwing Sleeves Beach Cover Up Summer Floral Print Caftan Dress",
-      "image_url": "https://m.media-amazon.com/images/I/81-f8BOsHsL.jpg",
+      "title": "Women's 3 Piece Tankini Swimsuit Tummy Control with Bra Pocket Boy Shorts | Modest Bathing Suit, Athletic Style, Strappy-Back Support, High-Waist Fit, Built-In Brief, Side Pockets, Beach Swim Days",
+      "image_url": "https://m.media-amazon.com/images/I/716MQ9pXRnL.jpg",
       "heat_score": 62,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Yanziliu Women Kaftan Dresses Plus Size V-Neck Batwing Sleeves Beach Cover Up, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Women's 3 Piece Tankini Swimsuit Tummy Control with Bra Pocket Boy Shorts, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
       "id": "amz-swimwear-20",
@@ -1365,15 +685,15 @@
       "category_key": "swimwear",
       "category_name": "女士泳装与沙滩服",
       "category_en": "Swimwear & Beach",
-      "title": "KEYLORTING Plus Size Kaftan Dress Women, African Moo Moo Print Caftan, Batwing Dress, Beach Cover Up for Party and Loungewear",
-      "image_url": "https://m.media-amazon.com/images/I/71LXGeqnOVL.jpg",
+      "title": "Summer Mae Women's Tankini Swimsuits Tummy Control Modest Bathing Suits | Two Piece Swimwear with Pockets,Plus Size High-Waist Athletic Swimshorts,Built in Bra,Beach& Casual Outing",
+      "image_url": "https://m.media-amazon.com/images/I/61JPeLye9ZL.jpg",
       "heat_score": 60,
       "tags": [
         "Amazon Bestseller",
         "Swimwear & Beach",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing KEYLORTING Plus Size Kaftan Dress Women African Moo Moo Print Caftan Batwing, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Summer Mae Women's Tankini Swimsuits Tummy Control Modest Bathing Suits Two Piece, high-end Swimwear & Beach editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     }
   ]
 }
