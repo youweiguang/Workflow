@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:32:20Z",
+  "updated_at": "2026-12-29T23:49:14Z",
   "total": 20,
   "platforms": [
     "Amazon Fashion"
@@ -16,344 +16,344 @@
   ],
   "items": [
     {
-      "id": "amz-tops-1",
+      "id": "amz-activewear-1",
       "rank": 1,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Trendy Queen Womens Long Sleeve T Shirts Fall Fashion Basic Y2K Tops 2026 | Buttery-Soft, Super Stretchy, Fitted Cute Tops, Going Out Basic Tees, Compression Underscrubs Shirts",
-      "image_url": "https://m.media-amazon.com/images/I/61dKra3latL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "PINSPARK 2 Piece Sets for Women 1/2 Zip Sweatsuit 2026 Matching Outfit Fall | Lightweight Air Layer Fabric, Loose Fit Sweatshirt, Straight Leg Pants with Pockets, Soft Lounge Sets, Airport Outfits Women",
+      "image_url": "https://m.media-amazon.com/images/I/61nc9hITqnL.jpg",
       "heat_score": 98,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Long Sleeve T Shirts Fall Fashion Basic Y2K Tops, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women 1/2 Zip Sweatsuit 2026 Matching Outfit, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-2",
+      "id": "amz-activewear-2",
       "rank": 2,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "ANRABESS Women Long Sleeve Shirts Ribbed Fitted Tops | Slim Basic Tee,2026 Fall Outfits,Lightweight Knit T-Shirt,Soft Underscrub,Winter Layer Clothing,Casual Work & Everyday Wear",
-      "image_url": "https://m.media-amazon.com/images/I/71QZExoIbxL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "PRETTYGARDEN 2 Piece Lounge Sets for Women Matching Sweatsuits | Oversized Hoodies & Baggy Wide Leg Sweatpants,Casual Sweat Set,Workout Tracksuit,Airport Travel Outfits,Fashion Fall Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/61XazXX6TIL.jpg",
       "heat_score": 96,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing ANRABESS Women Long Sleeve Shirts Ribbed Fitted Tops Slim Basic Tee 2026, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN 2 Piece Lounge Sets for Women Matching Sweatsuits Oversized Hoodies &, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-3",
+      "id": "amz-activewear-3",
       "rank": 3,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Amazon Essentials Women's Regular-Fit Long-Sleeve Crewneck T-Shirt",
-      "image_url": "https://m.media-amazon.com/images/I/71HmhoOwRUL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "AUTOMET Womens Mock Neck 2 Piece Lounge Sweat Sets Matching Fall Fashion | Drawstring Sweatshirts,Wide Leg Sweatpants,Elastic Waistband,Side Pockets",
+      "image_url": "https://m.media-amazon.com/images/I/51Qw080cioL.jpg",
       "heat_score": 94,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Women's Regular-Fit Long-Sleeve Crewneck T-Shirt, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Womens Mock Neck 2 Piece Lounge Sweat Sets Matching Fall Fashion, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-4",
+      "id": "amz-activewear-4",
       "rank": 4,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Trendy Queen Womens Short Sleeve T Shirt Basic Summer Top | Buttery-Soft Stretch Fabric, Breathable, Figure-Flattering, Slim Fit Y2K Crop Tops for Workouts and Going Out",
-      "image_url": "https://m.media-amazon.com/images/I/613+lFVMnEL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "PRETTYGARDEN Women's 2 Piece Matching Lounge Set Sweatsuits | Zip Up Sweatshirt, Long Sleeve Pullover Tops, Elastic Waist Drawstring, Wide Leg Pants Pocket, Fall Tracksuit, Spring Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/61mVGvGfGKL.jpg",
       "heat_score": 92,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Short Sleeve T Shirt Basic Summer Top Buttery-Soft Stretch, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Women's 2 Piece Matching Lounge Set Sweatsuits Zip Up Sweatshirt Long, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-5",
+      "id": "amz-activewear-5",
       "rank": 5,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "PRETTYGARDEN Womens Bell Long Sleeve Ribbed Knit Tops | Trendy Boat Neck Y2K Cropped Going Out Tops, Ruched Slim Fit Cute Garment Friendly Shirts, Fall Outfits, Fashion Clothing",
-      "image_url": "https://m.media-amazon.com/images/I/61hOE6fFE-L.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "AUTOMET Womens 2 Piece Lounge Sets Fall Outfits Matching Sweat Sets | Oversized Hoodies,Kangaroo Pocket,Drop Shoulder,Side Pockets Sweatpants",
+      "image_url": "https://m.media-amazon.com/images/I/71+4eGdxdpL.jpg",
       "heat_score": 90,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing PRETTYGARDEN Womens Bell Long Sleeve Ribbed Knit Tops Trendy Boat Neck Y2K, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Womens 2 Piece Lounge Sets Fall Outfits Matching Sweat Sets Oversized, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-6",
+      "id": "amz-activewear-6",
       "rank": 6,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "TNNZEET Long Sleeve Shirts for Women Fall Fashion Workout Crop Top Y2K 2026 | Slim Fitted Basic Tee,Soft Stretchy Underscrub,Workout & Business & Going Out,Daily Wear School Teacher Outfit,Winter Clothes",
-      "image_url": "https://m.media-amazon.com/images/I/71ISiBYu4DL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "PINSPARK 2 Piece Sets for Women 1/4 Zip Lounge Matching Set Fall Outfits | Petite& Regular& Tall, Oversized Sweatshirt, Wide Leg Pants with Drawstring Pockets, Sweatsuit, 2026 Travel Airport Tracksuit",
+      "image_url": "https://m.media-amazon.com/images/I/61r3OFiEKUL.jpg",
       "heat_score": 88,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing TNNZEET Long Sleeve Shirts for Women Fall Fashion Workout Crop Top Y2K, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women 1/4 Zip Lounge Matching Set Fall, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-7",
+      "id": "amz-activewear-7",
       "rank": 7,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "AUTOMET Women's Crew Neck Long Sleeve Shirts Cute Basic Tops 2026 | Compression Underscrub, High Stretch, Buttery-soft, Pairs with Jeans or Skirts, Versatile Layering, Gym to Street",
-      "image_url": "https://m.media-amazon.com/images/I/61c9MPPWsTL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "ANRABESS Women 2 Piece Set Sweatsuits Lounge Fall Outfits | Quarter Zip Pullover Wide Leg Pants & Pockets Matching Set,Casual Travel Fashion Airport Vacation Clothing,Sweat Track Suits",
+      "image_url": "https://m.media-amazon.com/images/I/51RqYmL9tML.jpg",
       "heat_score": 86,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Women's Crew Neck Long Sleeve Shirts Cute Basic Tops 2026 Compression, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing ANRABESS Women 2 Piece Set Sweatsuits Lounge Fall Outfits Quarter Zip Pullover, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-8",
+      "id": "amz-activewear-8",
       "rank": 8,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Amazon Essentials Women's Slim-Fit Ribbed Scoop Neck Tank Tops, Pack of 2",
-      "image_url": "https://m.media-amazon.com/images/I/71GqTLqNjQL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "XIEERDUO Sweatsuits Women 2 Piece Outfit Matching Lounge Sets Fall Outfits 2025 Fashion Clothing Crewneck Track Suits",
+      "image_url": "https://m.media-amazon.com/images/I/519ToowF-eL.jpg",
       "heat_score": 84,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Amazon Essentials Women's Slim-Fit Ribbed Scoop Neck Tank Tops Pack of 2, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing XIEERDUO Sweatsuits Women 2 Piece Outfit Matching Lounge Sets Fall Outfits 2025, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-9",
+      "id": "amz-activewear-9",
       "rank": 9,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Gildan Adult Ultra Cotton T-Shirt, Style G2000, Multipack",
-      "image_url": "https://m.media-amazon.com/images/I/61x-LF9fyYL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "Workout Sets for Women 2 Pieces Seamless Yoga Legging Removable Bra Padding | Two Piece High-Waisted Butter Soft Activewear Plus Size Clothing Deportivo Para Mujer, Sports Supportive Cute Casual Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/61+WyxIzCGL.jpg",
       "heat_score": 82,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Gildan Adult Ultra Cotton T-Shirt Style G2000 Multipack, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Workout Sets for Women 2 Pieces Seamless Yoga Legging Removable Bra Padding, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-10",
+      "id": "amz-activewear-10",
       "rank": 10,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Trendy Queen Women's Double Lined Square Neck Tank Top | Buttery Soft Not See Through Crop Cami, Stretchy Slim Fit Tank for Summer Layering & Daily Casual Workout Wear",
-      "image_url": "https://m.media-amazon.com/images/I/61Dpulp6GbL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "PINSPARK 2 Piece Sets for Women Half Zip Lounge Sets Tracksuit Fall 2026 | Stand Collar, Kangaroo Pocket, Wide Leg Pants, Drawstring, Relaxed Fit, Travel Airport Casual, Soft Lightweight Matching Set",
+      "image_url": "https://m.media-amazon.com/images/I/61UEx5w172L.jpg",
       "heat_score": 80,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Women's Double Lined Square Neck Tank Top Buttery Soft Not, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women Half Zip Lounge Sets Tracksuit Fall, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-11",
+      "id": "amz-activewear-11",
       "rank": 11,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Zeagoo Women Long Sleeve Shirts Slim Fit Going Out Tops Crewneck Basic Tee | Stretchy Fitted Tops for Casual, Versatile T-Shirt, Soft Layering Shirts, Perfect for Summer and Fall Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/71qDSW+VUcL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "PINSPARK 2 Piece Sets for Women Long Sleeve Half Zip Tracksuit Lounge Sets | Luxury & Coziness Fabric, Kangaroo Pocket Sweatshirt, Drawstring Joggers Pants,2026 Fall Travel Outfits Matching Set",
+      "image_url": "https://m.media-amazon.com/images/I/61NdipetIJL.jpg",
       "heat_score": 78,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Women Long Sleeve Shirts Slim Fit Going Out Tops Crewneck Basic, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women Long Sleeve Half Zip Tracksuit Lounge, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-12",
+      "id": "amz-activewear-12",
       "rank": 12,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Trendy Queen Oversized Tshirts for Women Long Sleeve Top Basic Tee | Workout Gym Athletic T-Shirt, Crewneck Fall Fitness Clothing, Y2k Streetwear,Plus Size Fashion, Winter Outfits, Cute Tshirts",
-      "image_url": "https://m.media-amazon.com/images/I/51CxQQZ5O5L.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "ABOCIW Layered Workout Sets for Women 2 Piece Polka Dot Sports Bra High Waist Shorts Gym Active Yoga Pilates Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/61stEW4eilL.jpg",
       "heat_score": 76,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Oversized Tshirts for Women Long Sleeve Top Basic Tee Workout, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing ABOCIW Layered Workout Sets for Women 2 Piece Polka Dot Sports Bra, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-13",
+      "id": "amz-activewear-13",
       "rank": 13,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Trendy Queen Womens Fitted Short Sleeve Shirt Buttery Soft Top Stretchy Tee | Crewneck Crop, Basic T, Workout Gym Outfits, Cute Summer, Y2k Going Out, Fashion Clothing, Compression Streetwear",
-      "image_url": "https://m.media-amazon.com/images/I/715tujZzIvL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "JUICICI Two Piece Sets for Women Striped Lounge Set Airport Travel Outfits | Loung Sets,Fall Fashion Clothing,Two Piece Sweatsuits,Airport Travel,Teacher Outfits,Vacation,Casual Track Suits,Loungewear",
+      "image_url": "https://m.media-amazon.com/images/I/71vtq0BJlhL.jpg",
       "heat_score": 74,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Fitted Short Sleeve Shirt Buttery Soft Top Stretchy Tee, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing JUICICI Two Piece Sets for Women Striped Lounge Set Airport Travel Outfits, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-14",
+      "id": "amz-activewear-14",
       "rank": 14,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Trendy Queen Womens Off The Shoulder Oversized Tops | Long Sleeve Tshirts,Going Out Y2K Tops,Fall Winter Outfits,Plus Size Workout Gym Clothes,Sexy T-shirts",
-      "image_url": "https://m.media-amazon.com/images/I/71NEmca9V2L.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "PINSPARK 2 Piece Sets for Women Two-Way Zip Top Wide Leg Pants Tracksuit | Regular & Petite,Kangaroo Pockets,Stand Collar,Breathable,Luxurious,Lounge,Travel,Athleisure,Vacation",
+      "image_url": "https://m.media-amazon.com/images/I/619-k7dnmoL.jpg",
       "heat_score": 72,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Off The Shoulder Oversized Tops Long Sleeve Tshirts Going, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing PINSPARK 2 Piece Sets for Women Two-Way Zip Top Wide Leg Pants, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-15",
+      "id": "amz-activewear-15",
       "rank": 15,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Trendy Queen Womens Double Lined Adjustable Spaghetti Strap Tank Tops | Summer Camisole Athletic Workout Gym Going Out Cute Basic Crop Top for juniors",
-      "image_url": "https://m.media-amazon.com/images/I/61PEW7kYEXL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "Trendy Queen Women's Mock Neck 2 Piece Sweat Sets Sweatsuits Fall Outfits | Two Piece Matching Set, Airport Travel Outfits, Fall Winter Fashion Clothes 2026, Oversized Sweatshirts & Wide Leg Sweatpants",
+      "image_url": "https://m.media-amazon.com/images/I/51NMt3HadYL.jpg",
       "heat_score": 70,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Womens Double Lined Adjustable Spaghetti Strap Tank Tops Summer Camisole, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Women's Mock Neck 2 Piece Sweat Sets Sweatsuits Fall Outfits, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-16",
+      "id": "amz-activewear-16",
       "rank": 16,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Zeagoo Women's Casual Shirts Long Sleeve Tops Crewneck Tshirts Fall Clothes | Breathable Comfort Lightweight Basic Tees,Casual Workout Clothes,Solid or Graphic Tshirts,2026 Fashion Outfit",
-      "image_url": "https://m.media-amazon.com/images/I/81Uyta4mBCL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "Nimsruc Two Piece Outfits For Women Workout Set Long Sleeve Tracksuit Zip Up Sweatsuits",
+      "image_url": "https://m.media-amazon.com/images/I/51L4eUFC+WL.jpg",
       "heat_score": 68,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Women's Casual Shirts Long Sleeve Tops Crewneck Tshirts Fall Clothes Breathable, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Nimsruc Two Piece Outfits For Women Workout Set Long Sleeve Tracksuit Zip, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-17",
+      "id": "amz-activewear-17",
       "rank": 17,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "IWD Women's Long Sleeve Mock Neck Shirt Ribbed Knit Ruched Slim Fit Tops | Soft Stretchy Blouse, Fitted Cinched Waist, Business Casual Going Out Outfits, Work Office Daily Dressy Tee, Spring Clothes",
-      "image_url": "https://m.media-amazon.com/images/I/818sw-hg4xL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "Tanming Womens 2 Piece Outfit Sweater Lounge Sets Tracksuits | Two Piece Matching Sets, Long Sleeve Knit Top, Wide Leg Flowy Pant, Fall Winter Clothes, Travel Airport Vacation Outfits",
+      "image_url": "https://m.media-amazon.com/images/I/61Pf7iG8U2L.jpg",
       "heat_score": 66,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing IWD Women's Long Sleeve Mock Neck Shirt Ribbed Knit Ruched Slim Fit, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Tanming Womens 2 Piece Outfit Sweater Lounge Sets Tracksuits Two Piece Matching, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-18",
+      "id": "amz-activewear-18",
       "rank": 18,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "Zeagoo Satin Blouses for Women Silk Button Down Shirts Long Sleeve Tops | Dressy Casual Shirts, Business Casual Outfits, Ladys Fashion Clothes for Spring Summer Fall",
-      "image_url": "https://m.media-amazon.com/images/I/71t+ZRQ2XqL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "AUXDIO Women 2 Piece Workout Sets Zip Up Hoodie Tracksuit Jogger Pants | Lightweight Soft Stretch Sweatsuit Set, Jogging Activewear for Workout Gym Yoga Lounge Travel, Fall Casual Wear, Comfortable",
+      "image_url": "https://m.media-amazon.com/images/I/61MW-yyfL4L.jpg",
       "heat_score": 64,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing Zeagoo Satin Blouses for Women Silk Button Down Shirts Long Sleeve Tops, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUXDIO Women 2 Piece Workout Sets Zip Up Hoodie Tracksuit Jogger Pants, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-19",
+      "id": "amz-activewear-19",
       "rank": 19,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "OFEEFAN Womens Polo Shirts Long Sleeve Fall Teachers Outfits Tunic Tops",
-      "image_url": "https://m.media-amazon.com/images/I/718xC5f7DTL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "AUTOMET Women's Sweatsuits 2 Piece Outfits Lounge Sets | Cozy Airport Outfits,Casual Sweat Sets for Fall and Winter,Half Zip Pullover and Baggy Sweatpants with Pockets",
+      "image_url": "https://m.media-amazon.com/images/I/517TIPa2UML.jpg",
       "heat_score": 62,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing OFEEFAN Womens Polo Shirts Long Sleeve Fall Teachers Outfits Tunic Tops, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Women's Sweatsuits 2 Piece Outfits Lounge Sets Cozy Airport Outfits Casual, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     },
     {
-      "id": "amz-tops-20",
+      "id": "amz-activewear-20",
       "rank": 20,
       "platform": "Amazon Fashion",
-      "category_key": "tops",
-      "category_name": "上衣与衬衫",
-      "category_en": "Tops & Shirts",
-      "title": "AUTOMET Women's Long Sleeve Shirts Fall Blouses Dressy Casual Tops Outfits | Henley Cute Womens Blouses, Winter Fall Fashion Clothes, Business Casual Work Trendy Tops for Women, Teacher School Outfits",
-      "image_url": "https://m.media-amazon.com/images/I/819fXRMeQDL.jpg",
+      "category_key": "activewear",
+      "category_name": "运动与套装",
+      "category_en": "Activewear & Sets",
+      "title": "Trendy Queen Women's 2 Piece Oversized Sweatsuits Snap Button Mock Neck | Soft Fleece Pullover Sweatshirt, Wide Leg Sweatpants, Airport Travel Outfits, Comfy Matching Set, Fall Winter Fashion Clothes",
+      "image_url": "https://m.media-amazon.com/images/I/61VgF5DZrSL.jpg",
       "heat_score": 60,
       "tags": [
         "Amazon Bestseller",
-        "Tops & Shirts",
+        "Activewear & Sets",
         "Spring/Summer 2026"
       ],
-      "prompt_recipe": "commercial fashion catalog photography of a model wearing AUTOMET Women's Long Sleeve Shirts Fall Blouses Dressy Casual Tops Outfits Henley, high-end Tops & Shirts editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
+      "prompt_recipe": "commercial fashion catalog photography of a model wearing Trendy Queen Women's 2 Piece Oversized Sweatsuits Snap Button Mock Neck Soft, high-end Activewear & Sets editorial style, clean studio background, ultra-detailed fabric textures, professional studio lighting, trending on Amazon Fashion, 8k resolution, photorealistic"
     }
   ]
 }
